@@ -128,7 +128,7 @@ One step is added: **Q1**, the visual slice. It prepares the same places that *F
 
 | Order | Step | Status |
 |---|---|---|
-| 1 | Milestone 5: December 2021 entrance | Conditionally accepted, walkthrough pending |
+| 1 | Milestone 5: December 2021 entrance | Accepted 27 December 2026 |
 | 2 | **Q1: Main Entrance to Playing Field at full quality** | Approved as a step, not started |
 | 3 | *First Walk* | Approved direction, needs a separate go-ahead |
 | 4 | Time Machine | Approved direction, separate milestone |

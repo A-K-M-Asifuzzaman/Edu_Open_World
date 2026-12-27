@@ -23,7 +23,7 @@ Milestone 5, the December 2021 entrance, comes first.
 
 | Campus track | Experience track |
 |---|---|
-| 5. Entrance, December 2021 (built, conditionally accepted, walkthrough pending) | |
+| 5. Entrance, December 2021 (built, accepted 27 December 2026) | |
 | | [Visual upgrade, entrance to field](VISUAL_UPGRADE_PLAN.md), approved as a step, not started |
 | | *First Walk*, small polished version |
 | 6. North gate, rest of the field, courts, platforms, stage | Time Machine for the entrance; more quest stops as places pass validation |

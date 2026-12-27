@@ -1,6 +1,6 @@
 # Entrance, December 2021: reconstruction and test report
 
-Milestone 5, 27 December 2026. Level: `/Game/EDU/Maps/L_EDU_Campus`. **Conditionally accepted: the reported automated checks passed. The owner's own walkthrough is still open.**
+Milestone 5, 27 December 2026. Level: `/Game/EDU/Maps/L_EDU_Campus`. **Accepted by the project owner on 27 December 2026 after their own walkthrough, including the remaining limitations listed here.**
 
 **December 2021 appearance, estimated scale.** The overall size may be wrong by about 7%, because nothing was measured on site. This is a historical reconstruction. It says nothing about the campus in 2026.
 

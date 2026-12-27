@@ -1,13 +1,13 @@
 # Visual upgrade plan: entrance to playing field
 
-Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Approved, not started.** The files in section 9 are downloaded but not used.
+Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Approved. Building may start.**
 
 | Before building starts | Status |
 |---|---|
 | Visual upgrade before *First Walk* | Approved |
 | Asset policy (section 3) | Approved |
 | Two student characters, only after the visual quality is approved | Approved |
-| Owner's own walkthrough of Milestone 5 | **Open** |
+| Owner's own walkthrough of Milestone 5 | Done, accepted |
 | This plan, with its download list (section 9) | Approved |
 
 ## 1. The result in one page
