@@ -1,0 +1,18 @@
+{
+ "SoftSun": {
+  "intensity": 0.8999999761581421,
+  "light_source_angle": 20.0,
+  "temperature": 6200.0,
+  "shadow_amount": 1.0
+ },
+ "SkyLight": {
+  "intensity": 1.0499999523162842,
+  "real_time_capture": true
+ },
+ "Haze": {
+  "fog_density": 0.029999999329447746,
+  "fog_height_falloff": 0.019999999552965164,
+  "start_distance": 6000.0,
+  "fog_max_opacity": 1.0
+ }
+}

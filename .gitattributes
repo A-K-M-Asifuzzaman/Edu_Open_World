@@ -6,3 +6,5 @@
 *.uproject text
 *.fbx filter=lfs diff=lfs merge=lfs -text
 *.blend filter=lfs diff=lfs merge=lfs -text
+
+*.exr filter=lfs diff=lfs merge=lfs -text
