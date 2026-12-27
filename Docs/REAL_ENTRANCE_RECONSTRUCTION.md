@@ -2,7 +2,7 @@
 
 27 December 2026. Level: `/Game/EDU/Maps/L_EDU_RealEntrance`.
 
-**Historical reconstruction of the entrance as it looked in 2017.** It is kept as a historical reference. A December 2021 version is planned in [PHASE_5_PLAN.md](PHASE_5_PLAN.md). Neither shows verified 2026 conditions.
+**Historical reconstruction of the entrance as it looked in 2017.** It is kept as a historical reference. The December 2021 version is a separate model: [ENTRANCE_2021.md](ENTRANCE_2021.md). Neither shows verified 2026 conditions.
 
 **Not declared architecturally accurate. Two shape errors are known: the rear of the canopy and the outline of the two-storey block** (sections 6 and 9). Nothing has been measured on site. The overall size may be wrong by about 7% either way, so no dimension here is good to the centimetre.
 

@@ -1,7 +1,8 @@
 """Blender: builds the pieces, renders them through the three solved photo cameras for comparison.
 blender -b -P render_check.py -- <solve.json> <outdir> [export]
 With "export": also writes one FBX per piece plus manifest.json for build_level.py, and the editable .blend.
-With "campus": handles the field zone (../EDU_RealCampus/field_zone.py) and shows the entrance beside it; use field_cameras.json as <solve.json>."""
+With "campus": handles the field zone (../EDU_RealCampus/field_zone.py) and shows the entrance beside it; use field_cameras.json as <solve.json>.
+With "2021": handles the December 2021 parts (../EDU_Entrance2021/entrance_2021.py) and shows everything around them; use cameras_2021.json."""
 import json, math, os, sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -13,18 +14,26 @@ import entrance_geometry as G
 args = sys.argv[sys.argv.index("--") + 1:]
 solve, out, export = json.load(open(args[0])), args[1], "export" in args
 S = G.UNIT_CM / 100.0
-CAMPUS, DEST, PIECES = "campus" in args, HERE, G.PIECES
+NOW, DEST, PIECES = "2021" in args, HERE, G.PIECES
+CAMPUS = "campus" in args or NOW
 if CAMPUS:
-    DEST = os.path.join(HERE, "..", "EDU_RealCampus"); sys.path.insert(0, DEST)
+    ENTRANCE = list(G.PIECES); DEST = os.path.join(HERE, "..", "EDU_RealCampus"); sys.path.insert(0, DEST)
     import field_zone as Z
-    N = len(Z.PIECES); PIECES = Z.PIECES + [p for p in G.PIECES[:-N] if p["name"] not in Z.SKIP]
+    PIECES, SKIP, BLEND = Z.PIECES, Z.SKIP, "EDU_FieldZone.blend"
+    if NOW:
+        DEST = os.path.join(HERE, "..", "EDU_Entrance2021"); sys.path.insert(0, DEST)
+        import entrance_2021 as Y
+        ENTRANCE, PIECES, SKIP, BLEND = ENTRANCE + Z.PIECES, Y.PIECES, Z.SKIP | Y.REPLACED, "EDU_Entrance2021.blend"
+    N = len(PIECES); PIECES = PIECES + [p for p in ENTRANCE if p["name"] not in SKIP]
 PLANTS = {"leaf", "yellowleaf", "redleaf", "flower"}
 COL = dict(white=(.72, .72, .70), white2=(.55, .56, .54), joint=(.2, .2, .2), roofpanel=(.75, .82, .82), brick=(.22, .055, .035), brickplain=(.22, .055, .035),
            black=(.012, .013, .015), granite=(.03, .03, .032), glass=(.02, .035, .04), blind=(.42, .55, .53), steel=(.3, .32, .33), timber=(.25, .10, .05),
            concrete=(.35, .34, .31), forecourt=(.38, .33, .29), asphalt=(.17, .16, .15), redline=(.35, .12, .12), grass=(.07, .16, .03), leaf=(.05, .12, .03),
            leaf2=(.12, .28, .04), paver=(.22, .2, .19), deck=(.3, .2, .14), tread=(.55, .48, .40), lamp=(.8, .75, .5),
            fieldgrass=(.16, .25, .06), dryground=(.3, .24, .13), drygrass=(.22, .23, .08), stone=(.55, .53, .48), kerb=(.72, .72, .70), shutter=(.3, .36, .42), orange=(.6, .2, .05), yellowleaf=(.3, .33, .05),
-           redleaf=(.4, .06, .04), flower=(.45, .15, .5), potgreen=(.02, .1, .07), potblue=(.05, .25, .35), potred=(.45, .1, .05), brownstone=(.07, .045, .04), metal=(.5, .53, .54), redpaint=(.6, .03, .03))
+           redleaf=(.4, .06, .04), flower=(.45, .15, .5), potgreen=(.02, .1, .07), potblue=(.05, .25, .35), potred=(.45, .1, .05), brownstone=(.07, .045, .04), metal=(.5, .53, .54), redpaint=(.6, .03, .03),
+           canopyglass=(.22, .42, .44), canopybelow=(.75, .82, .82), blueframe=(.03, .08, .12), terracetile=(.62, .47, .33), whiteblind=(.7, .74, .7), roofconcrete=(.42, .42, .34), roofedge=(.5, .5, .42),
+           tankblue=(.02, .06, .1), soil=(.06, .04, .03), hedge=(.16, .16, .05), cycad=(.03, .09, .04), yellowpaint=(.7, .4, .05), terracotta=(.5, .24, .13), orangeleaf=(.6, .28, .04))
 
 
 def P(q):  # photo axes -> Blender axes; Unreal later flips Y, giving Unreal X = into the building, Unreal Y = along the wall
@@ -71,7 +80,7 @@ for p in PIECES:
     ob = bpy.data.objects.new(p["name"], me); ob.location = piv
     sc.collection.objects.link(ob)
     bpy.context.view_layer.objects.active = ob
-    if any(s[0] == "hull" for s in p["solids"]) and "tread" not in names and p["name"] not in ("Banana_Plant", "Entrance_Steps") and not PLANTS & set(names):  # a 45 degree bevel on a step blocks the character
+    if any(s[0] == "hull" for s in p["solids"]) and "tread" not in names and p["name"] not in ("Banana_Plant", "Entrance_Steps", "E21_Hall_Steps", "E21_Hall_Floor", "E21_Hall_Ramp", "E21_SpeedHump") and not PLANTS & set(names):  # a 45 degree bevel on a step blocks the character
         bv = ob.modifiers.new("Bevel", "BEVEL"); bv.width = .008; bv.segments = 1; bv.limit_method = "ANGLE"; bv.angle_limit = math.radians(40)
     me.set_sharp_from_angle(angle=math.radians(75 if PLANTS & set(names) else 30))
     manifest.append(dict(name=p["name"], folder=p["folder"], grade=p["grade"], note=p["note"], materials=names,
@@ -91,7 +100,7 @@ if export:
                                  mesh_smooth_type="FACE", add_leaf_bones=False, bake_anim=False, apply_scale_options="FBX_SCALE_ALL")
         ob.location = loc
     json.dump(dict(unit_cm=G.UNIT_CM, pieces=manifest), open(os.path.join(DEST, "manifest.json"), "w"), indent=1)
-    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(DEST, "EDU_FieldZone.blend" if CAMPUS else "EDU_RealEntrance.blend"), compress=True)
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(DEST, BLEND if CAMPUS else "EDU_RealEntrance.blend"), compress=True)
     print("EXPORTED", len(manifest), "pieces", tris, "triangles")
 
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True

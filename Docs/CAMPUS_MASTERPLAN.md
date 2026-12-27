@@ -23,6 +23,8 @@ Evidence and timestamps: [EDU_VIDEO_REFERENCES.md](EDU_VIDEO_REFERENCES.md). How
 
 ![Status of the 21 areas](PHASE_5_STATUS.png)
 
+The picture shows the state before Milestone 5. Since then areas 11 and 12 have their December 2021 shape: [ENTRANCE_2021.md](ENTRANCE_2021.md).
+
 ## The 21 areas
 
 Area numbers match the picture. "Placeholder" means the number was picked only so the block is visible.
@@ -39,8 +41,8 @@ Area numbers match the picture. "Placeholder" means the number was picked only s
 | 8 | Lower grass with planters | Inferred | Placeholder | V1 0:37; V2 5:20 |
 | 9 | Amphitheatre | Clear | Placeholder; the bowl is not shaped | V1 0:34; V2 5:00 |
 | 10 | Roof terrace above the window wall | Clear | Estimated | V1 0:37; V2 5:00 |
-| 11 | Two-storey block | Clear in the video, L-shaped. **The entrance model has a wrong rectangular outline** | Estimated from the east front only | V1 0:07, 0:34, 0:37 |
-| 12 | Canopy | Clear in the video. **One rear corner of the entrance model is about 9 m out of place** | Estimated; shown flat here, sloped in the entrance model | V1 0:10, 0:34, 0:37; 2017 photos |
+| 11 | Two-storey block | Clear, L-shaped. Corrected in the campus level; the 2017 level keeps the wrong rectangle | Estimated from the east front only | V1 0:07, 0:34, 0:37 |
+| 12 | Canopy | Clear. Corrected in the campus level; the 2017 level keeps a rear corner about 9 m out of place | Estimated; shown flat here, sloped in the entrance model | V1 0:10, 0:34, 0:37; 2017 photos |
 | 13, 14 | Metal-roof halls | Inferred | Placeholder, 7 m | V2 2:40, 4:55 |
 | 15 | Guard house | Clear | Estimated | V1 0:10, 0:13 |
 | 16 | Basketball half court | Clear, official size assumed | Placeholder | V2 2:56 |
@@ -57,9 +59,9 @@ Real features seen in the videos that the 21 areas leave out. Milestones are exp
 | ID | Feature | Seen in | Built? | Milestone |
 |---|---|---|---|---|
 | F1 | North gate | V1 0:37; V2 1:08–1:16 | No | 6 |
-| F2 | Yellow speed hump | V1 0:07–0:19, 0:37; V2 0:46 | No | 5 |
-| F3 | Lower terrace in front of the two-storey block, with pots and a glass railing | V1 0:07, 0:37; V2 0:46 | No | 5 |
-| F4 | Hedge beds between the motorbike parking and the potted strip | V1 0:37; V2 0:46 | No | 5 |
+| F2 | Yellow speed hump | V1 0:07–0:19, 0:37; V2 0:46 | Yes | 5 |
+| F3 | Lower terrace in front of the two-storey block, with pots and a railing | V1 0:07, 0:37; V2 0:46 | Yes | 5 |
+| F4 | Hedge beds between the motorbike parking and the potted strip | V1 0:37; V2 0:46 | Yes | 5 |
 | F5 | Tiled passage and stair between the amphitheatre and the two-storey block | V1 0:34, 0:37 | No | 8 |
 | F6 | Planted terraces, brick edges and striped wall beside the slide | V1 0:22; V2 2:05 | No | 7 |
 | F7 | Green pergola, "EDU" letters and small pool at the slide | V1 0:22 | No | 7 |
@@ -91,6 +93,6 @@ Real features seen in the videos that the 21 areas leave out. Milestones are exp
 
 ## Order of work
 
-Zone 1 is built for review: [CAMPUS_ZONE_1_FIELD.md](CAMPUS_ZONE_1_FIELD.md). The status of every area, the features this list leaves out and the order of the next milestones are in [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
+Built for review: zone 1, [CAMPUS_ZONE_1_FIELD.md](CAMPUS_ZONE_1_FIELD.md), and the December 2021 entrance, [ENTRANCE_2021.md](ENTRANCE_2021.md). The status of every area, the features this list leaves out and the order of the next milestones are in [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
 
 **Levels in Unreal.** One ordinary level is enough at this size. I would move to streamed sub-levels, one per zone, when memory or frame rate calls for it. World Partition is meant for much larger maps.
