@@ -1,0 +1,19 @@
+# Unreal generated folders (rebuilt automatically)
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+
+# IDE / generated project files
+*.xcworkspace
+*.xcodeproj
+*.sln
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+._*
