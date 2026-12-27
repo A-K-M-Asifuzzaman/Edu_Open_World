@@ -1,0 +1,405 @@
+{
+ "unit_cm": 145.0,
+ "pieces": [
+  {
+   "name": "Field_Grass",
+   "folder": "Field",
+   "grade": "B",
+   "note": "Playing field. Outline from overhead view; gentle fall to the south from angled views, unevenness not modelled",
+   "materials": [
+    "fieldgrass",
+    "drygrass",
+    "dryground"
+   ],
+   "location_cm": [
+    -3959.9498748779297,
+    -1326.7499923706055,
+    -445.1499938964844
+   ],
+   "triangles": 847
+  },
+  {
+   "name": "Field_SteppingStones",
+   "folder": "Field",
+   "grade": "B",
+   "note": "Line of pale paving stones from the road wall to the letters bank; count about 26",
+   "materials": [
+    "stone"
+   ],
+   "location_cm": [
+    -2784.7251892089844,
+    779.3749809265137,
+    -319.90411281585693
+   ],
+   "triangles": 1144
+  },
+  {
+   "name": "RoadWall_Extension",
+   "folder": "RoadWall",
+   "grade": "B",
+   "note": "White wall with a clipped hedge, continuing the road edge down to the stepping stones",
+   "materials": [
+    "kerb"
+   ],
+   "location_cm": [
+    -1918.6038970947266,
+    875.0749588012695,
+    -344.9294090270996
+   ],
+   "triangles": 396
+  },
+  {
+   "name": "RoadWall_Hedge",
+   "folder": "RoadWall",
+   "grade": "B",
+   "note": "Clipped hedge on the road wall",
+   "materials": [
+    "leaf"
+   ],
+   "location_cm": [
+    -1917.8207397460938,
+    889.5750045776367,
+    -319.39730644226074
+   ],
+   "triangles": 48
+  },
+  {
+   "name": "GuardHouse_Walls",
+   "folder": "GuardHouse",
+   "grade": "B",
+   "note": "Front: four brick piers seen in V1 0:13 and 0:10. Side and back walls estimated (C)",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    -2576.649856567383,
+    1725.5001068115234,
+    -239.24999237060547
+   ],
+   "triangles": 1848
+  },
+  {
+   "name": "GuardHouse_Roof",
+   "folder": "GuardHouse",
+   "grade": "B",
+   "note": "Flat concrete roof with a planted lawn inside a raised edge",
+   "materials": [
+    "kerb",
+    "fieldgrass"
+   ],
+   "location_cm": [
+    -2559.250068664551,
+    1732.7499389648438,
+    18.850000202655792
+   ],
+   "triangles": 264
+  },
+  {
+   "name": "GuardHouse_RoofPlants",
+   "folder": "GuardHouse",
+   "grade": "C",
+   "note": "Trailing growth along the roof edge, simplified",
+   "materials": [
+    "leaf"
+   ],
+   "location_cm": [
+    -2571.9375610351562,
+    1239.6315574645996,
+    42.05000102519989
+   ],
+   "triangles": 1196
+  },
+  {
+   "name": "GuardHouse_Front",
+   "folder": "GuardHouse",
+   "grade": "B",
+   "note": "Orange door, roller shutter and dark glazed room; use of the rooms unknown",
+   "materials": [
+    "shutter",
+    "white",
+    "orange",
+    "timber",
+    "glass",
+    "black"
+   ],
+   "location_cm": [
+    -2582.4501037597656,
+    1359.375,
+    -224.7499942779541
+   ],
+   "triangles": 1364
+  },
+  {
+   "name": "GuardHouse_Floor",
+   "folder": "GuardHouse",
+   "grade": "B",
+   "note": "Concrete floor, slightly above the grass",
+   "materials": [
+    "concrete"
+   ],
+   "location_cm": [
+    -2576.649856567383,
+    1671.1250305175781,
+    -282.7500104904175
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "GuardHouse_Planters",
+   "folder": "GuardHouse",
+   "grade": "B",
+   "note": "Two dark green tubs with yellow-leaved plants",
+   "materials": [
+    "potgreen",
+    "yellowleaf"
+   ],
+   "location_cm": [
+    -2944.0393447875977,
+    1052.7958869934082,
+    -236.03928089141846
+   ],
+   "triangles": 248
+  },
+  {
+   "name": "Bank_Hillside",
+   "folder": "LettersBank",
+   "grade": "C",
+   "note": "Grass bank with the letters (seen), and assumed hillside above it",
+   "materials": [
+    "leaf",
+    "grass"
+   ],
+   "location_cm": [
+    -3870.050048828125,
+    2921.7498779296875,
+    -263.69285583496094
+   ],
+   "triangles": 307
+  },
+  {
+   "name": "Bank_Wall",
+   "folder": "LettersBank",
+   "grade": "B",
+   "note": "Low white wall below the letters bank",
+   "materials": [
+    "kerb"
+   ],
+   "location_cm": [
+    -4697.999954223633,
+    713.2587432861328,
+    -318.78249645233154
+   ],
+   "triangles": 484
+  },
+  {
+   "name": "Bank_Path",
+   "folder": "LettersBank",
+   "grade": "B",
+   "note": "Concrete path below the bank; east of the overhead view its line is continued by estimate",
+   "materials": [
+    "concrete"
+   ],
+   "location_cm": [
+    -4690.7501220703125,
+    587.2499942779541,
+    -301.15647315979004
+   ],
+   "triangles": 20
+  },
+  {
+   "name": "Bank_EDU_Letters",
+   "folder": "LettersBank",
+   "grade": "B",
+   "note": "White EDU letters lying on the bank. Positions solved from V1 0:13 and 0:37",
+   "materials": [
+    "kerb"
+   ],
+   "location_cm": [
+    -3933.16650390625,
+    1295.2407836914062,
+    -65.54322838783264
+   ],
+   "triangles": 652
+  },
+  {
+   "name": "Bank_Planting",
+   "folder": "LettersBank",
+   "grade": "B",
+   "note": "Clipped bushes above the letters, dark ground cover, yellow and green hedge, flower row; plant shapes simplified",
+   "materials": [
+    "leaf",
+    "yellowleaf",
+    "flower"
+   ],
+   "location_cm": [
+    -4486.888885498047,
+    879.3201446533203,
+    -306.62903785705566
+   ],
+   "triangles": 7970
+  },
+  {
+   "name": "Bank_FlagPoles",
+   "folder": "LettersBank",
+   "grade": "B",
+   "note": "Two poles with red and white bands, and two short lamps. The flag itself is left out",
+   "materials": [
+    "white",
+    "redpaint",
+    "black"
+   ],
+   "location_cm": [
+    -3883.2199096679688,
+    999.831485748291,
+    -185.4869246482849
+   ],
+   "triangles": 1720
+  },
+  {
+   "name": "Garden_Hedges",
+   "folder": "Garden",
+   "grade": "B",
+   "note": "Hedge around the garden at the south edge of the field; open towards the field",
+   "materials": [
+    "yellowleaf",
+    "leaf"
+   ],
+   "location_cm": [
+    -3139.3091201782227,
+    -2652.035331726074,
+    -447.36766815185547
+   ],
+   "triangles": 192
+  },
+  {
+   "name": "Garden_Beds",
+   "folder": "Garden",
+   "grade": "B",
+   "note": "Flower rows and clipped round bushes; number of plants simplified",
+   "materials": [
+    "leaf",
+    "yellowleaf"
+   ],
+   "location_cm": [
+    -3127.138328552246,
+    -2378.376007080078,
+    -446.65117263793945
+   ],
+   "triangles": 4256
+  },
+  {
+   "name": "Boundary_SouthWall",
+   "folder": "Garden",
+   "grade": "C",
+   "note": "Plain concrete boundary wall; height estimated",
+   "materials": [
+    "concrete"
+   ],
+   "location_cm": [
+    -3378.499984741211,
+    -3429.249954223633,
+    -478.49998474121094
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "SignPath_Paving",
+   "folder": "SignPath",
+   "grade": "B",
+   "note": "Concrete path from the forecourt to the sign",
+   "materials": [
+    "concrete",
+    "joint"
+   ],
+   "location_cm": [
+    -1598.6249923706055,
+    -2341.749954223633,
+    -443.6999797821045
+   ],
+   "triangles": 178
+  },
+  {
+   "name": "SignPath_Beds",
+   "folder": "SignPath",
+   "grade": "B",
+   "note": "Planting beds on both sides of the path",
+   "materials": [
+    "dryground"
+   ],
+   "location_cm": [
+    -1581.9499969482422,
+    -2334.5001220703125,
+    -463.99998664855957
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "SignPath_Pots",
+   "folder": "SignPath",
+   "grade": "B",
+   "note": "Rows of potted plants. Rows are observed; each plant is generic",
+   "materials": [
+    "potblue",
+    "leaf",
+    "potred",
+    "redleaf",
+    "yellowleaf",
+    "potgreen"
+   ],
+   "location_cm": [
+    -1601.0234832763672,
+    -2315.848159790039,
+    -440.79999923706055
+   ],
+   "triangles": 7168
+  },
+  {
+   "name": "EdgePots",
+   "folder": "SignPath",
+   "grade": "B",
+   "note": "Five round clipped bushes in dark green pots along the forecourt edge",
+   "materials": [
+    "potgreen",
+    "leaf"
+   ],
+   "location_cm": [
+    -2086.8785858154297,
+    -1274.831199645996,
+    -445.4962730407715
+   ],
+   "triangles": 490
+  },
+  {
+   "name": "EDU_StoneSign",
+   "folder": "SignPath",
+   "grade": "B",
+   "note": "Dark stone block on steps with metal EDU letters. Plan size from V1 0:37, heights from V1 0:28",
+   "materials": [
+    "brownstone",
+    "steel",
+    "metal"
+   ],
+   "location_cm": [
+    -1616.7499542236328,
+    -3146.500015258789,
+    -449.4999885559082
+   ],
+   "triangles": 916
+  },
+  {
+   "name": "Zone_Surroundings",
+   "folder": "Ground",
+   "grade": "D",
+   "note": "Plain grass beyond the zone; not based on evidence",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    -2537.5,
+    -1595.0000762939453,
+    -469.21658515930176
+   ],
+   "triangles": 40
+  }
+ ]
+}

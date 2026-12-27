@@ -1,0 +1,42 @@
+# EDU Open World
+
+A walkable 3D study of the East Delta University (EDU) campus in Khulshi, Chattogram, Bangladesh, made with Unreal Engine 5.9.
+
+> **Not an official EDU project, and not a survey.** Sizes are estimated from photographs and video. The overall scale may be wrong by about 7%.
+
+![The playing field and EDU letters](Docs/Screenshots/CampusZone1/2_stones_letters.jpg)
+
+## Open it
+
+1. Install [Git LFS](https://git-lfs.com), then clone. Without LFS the 3D files arrive as tiny text placeholders.
+2. Open `MyProject.uproject` with Unreal Engine 5.9. The first start builds its caches and can take several minutes.
+3. In the Content Browser open `EDU/Maps/L_EDU_Campus` and press **Play**.
+
+**Controls:** W A S D to walk, mouse to look, Left Shift to sprint, Space to jump, Esc to stop.
+
+## Levels
+
+| Level | Content |
+|---|---|
+| `L_EDU_Campus` | Real entrance plus the first campus zone: field, guard house, EDU letters, garden, potted path, EDU sign |
+| `L_EDU_RealEntrance` | The entrance alone |
+| `L_EDU_Blockout` | Grey plan of all 21 campus areas. Coloured areas have placeholder heights |
+| `L_EDU_Prototype` | Fictional campus, used to test the controls |
+
+## Documents
+
+- [Campus zone 1: what is modelled, evidence, tests](Docs/CAMPUS_ZONE_1_FIELD.md)
+- [Campus masterplan](Docs/CAMPUS_MASTERPLAN.md)
+- [Entrance reconstruction](Docs/REAL_ENTRANCE_RECONSTRUCTION.md)
+- [Interior plan](Docs/INTERIOR_PLAN.md) (nothing built yet)
+- [Video sources](Docs/EDU_VIDEO_REFERENCES.md)
+
+## Licences and credits
+
+- **Unreal Engine content.** `Content/Characters`, `Content/Input`, `Content/LevelPrototyping`, `Content/ThirdPerson` and the matching external actor folders come from Epic's Third Person template, some of it modified. The character, controller and game mode in `Content/EDU/Blueprints` build on it. **You may use this content only as Licensed Technology under the [Unreal Engine End User License Agreement](LICENSE-UnrealEngine.txt), included here.**
+- EDU Open World uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere. Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+- **2017 photographs** by [Kritzolina](https://commons.wikimedia.org/wiki/File:Entrance_of_the_East_Delta_University_01.jpg), Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). They appear, cropped and combined with renders, in the `compare_*`, `outline_*` and `before_after_*` images in `Docs/Screenshots/RealEntrance`. Those images are also CC BY-SA 4.0.
+- **Videos** by Riaz Mohammed Films (2021) and Mohammod Mostafa (2022) were studied for positions and appearance. No footage is included.
+- **Map facts** © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL.
+- **Everything else** (project scripts, meshes, textures) is original work. No licence has been chosen for it yet, so please ask before reusing it.
+- The name East Delta University belongs to the university, which has not reviewed or approved this project.

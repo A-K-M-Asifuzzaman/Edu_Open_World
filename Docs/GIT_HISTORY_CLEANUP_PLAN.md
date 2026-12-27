@@ -1,6 +1,12 @@
 # Git history: leftover access code and how to remove it
 
-27 December 2026. **Status: not resolved. The code is still in Git history. The cleanup has been rehearsed on a throwaway copy, never on this repository.** The value itself is deliberately not shown here.
+27 December 2026. **Status: done.** This repository holds the cleaned history. The value is deliberately not shown here. The text below is the plan as written before the cleanup, so it uses the old commit IDs.
+
+| Old commit | Cleaned commit |
+|---|---|
+| `029de73` | `e8a3d27` |
+| `5d3046e` | `85749c7` |
+| `b28bb12` | `3623d04` |
 
 ## What was found
 
@@ -43,8 +49,6 @@ This replaces the code with a blank in every commit. The work happens in a separ
 
 **Rehearsal, 27 December 2026.** Steps 2 and 3 were run on a throwaway copy of the two older commits. In each commit exactly one line changed, in `Config/DefaultEngine.ini`, and no stored object still contained the code. Large files and opening the cleaned project in Unreal were not part of the rehearsal.
 
-The rehearsal folder still exists and contains an uncleaned copy, `orig.git`. Delete the folder by hand: `/private/tmp/claude-501/s/258754238479/scratchpad/rehearsal`. It is in temporary storage.
-
 Tested commands, run in the copy only. The rule file holds this one line:
 
 ```
@@ -54,7 +58,3 @@ regex:(?m)^SecurityToken=[0-9A-Za-z]+==>SecurityToken=
 ```
 git filter-repo --force --replace-text rule.txt
 ```
-
-## If you do nothing
-
-That is acceptable while the repository stays private on this computer. **Do not push it anywhere, even to a private GitHub repository, until the cleanup is done.**

@@ -1,6 +1,7 @@
 """Blender: builds the pieces, renders them through the three solved photo cameras for comparison.
 blender -b -P render_check.py -- <solve.json> <outdir> [export]
-With "export": also writes one FBX per piece plus manifest.json for build_level.py, and the editable .blend."""
+With "export": also writes one FBX per piece plus manifest.json for build_level.py, and the editable .blend.
+With "campus": handles the field zone (../EDU_RealCampus/field_zone.py) and shows the entrance beside it; use field_cameras.json as <solve.json>."""
 import json, math, os, sys
 sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -12,10 +13,18 @@ import entrance_geometry as G
 args = sys.argv[sys.argv.index("--") + 1:]
 solve, out, export = json.load(open(args[0])), args[1], "export" in args
 S = G.UNIT_CM / 100.0
+CAMPUS, DEST, PIECES = "campus" in args, HERE, G.PIECES
+if CAMPUS:
+    DEST = os.path.join(HERE, "..", "EDU_RealCampus"); sys.path.insert(0, DEST)
+    import field_zone as Z
+    N = len(Z.PIECES); PIECES = Z.PIECES + [p for p in G.PIECES[:-N] if p["name"] not in Z.SKIP]
+PLANTS = {"leaf", "yellowleaf", "redleaf", "flower"}
 COL = dict(white=(.72, .72, .70), white2=(.55, .56, .54), joint=(.2, .2, .2), roofpanel=(.75, .82, .82), brick=(.22, .055, .035), brickplain=(.22, .055, .035),
            black=(.012, .013, .015), granite=(.03, .03, .032), glass=(.02, .035, .04), blind=(.42, .55, .53), steel=(.3, .32, .33), timber=(.25, .10, .05),
            concrete=(.35, .34, .31), forecourt=(.38, .33, .29), asphalt=(.17, .16, .15), redline=(.35, .12, .12), grass=(.07, .16, .03), leaf=(.05, .12, .03),
-           leaf2=(.12, .28, .04), paver=(.22, .2, .19), deck=(.3, .2, .14), tread=(.55, .48, .40), lamp=(.8, .75, .5))
+           leaf2=(.12, .28, .04), paver=(.22, .2, .19), deck=(.3, .2, .14), tread=(.55, .48, .40), lamp=(.8, .75, .5),
+           fieldgrass=(.16, .25, .06), dryground=(.3, .24, .13), drygrass=(.22, .23, .08), stone=(.55, .53, .48), kerb=(.72, .72, .70), shutter=(.3, .36, .42), orange=(.6, .2, .05), yellowleaf=(.3, .33, .05),
+           redleaf=(.4, .06, .04), flower=(.45, .15, .5), potgreen=(.02, .1, .07), potblue=(.05, .25, .35), potred=(.45, .1, .05), brownstone=(.07, .045, .04), metal=(.5, .53, .54), redpaint=(.6, .03, .03))
 
 
 def P(q):  # photo axes -> Blender axes; Unreal later flips Y, giving Unreal X = into the building, Unreal Y = along the wall
@@ -31,7 +40,7 @@ for k, c in COL.items():
     b.inputs["Roughness"].default_value = .1 if k in ("glass", "blind") else .7
     mats[k] = m
 manifest = []
-for p in G.PIECES:
+for p in PIECES:
     bm, names = bmesh.new(), []
     for s in p["solids"]:
         if s[1] not in names: names.append(s[1])
@@ -62,15 +71,16 @@ for p in G.PIECES:
     ob = bpy.data.objects.new(p["name"], me); ob.location = piv
     sc.collection.objects.link(ob)
     bpy.context.view_layer.objects.active = ob
-    if any(s[0] == "hull" for s in p["solids"]) and "tread" not in names and p["name"] not in ("Banana_Plant", "Entrance_Steps"):  # a 45 degree bevel on a step blocks the character
+    if any(s[0] == "hull" for s in p["solids"]) and "tread" not in names and p["name"] not in ("Banana_Plant", "Entrance_Steps") and not PLANTS & set(names):  # a 45 degree bevel on a step blocks the character
         bv = ob.modifiers.new("Bevel", "BEVEL"); bv.width = .008; bv.segments = 1; bv.limit_method = "ANGLE"; bv.angle_limit = math.radians(40)
-    me.set_sharp_from_angle(angle=math.radians(30))
+    me.set_sharp_from_angle(angle=math.radians(75 if PLANTS & set(names) else 30))
     manifest.append(dict(name=p["name"], folder=p["folder"], grade=p["grade"], note=p["note"], materials=names,
                          location_cm=[piv.x * 100, -piv.y * 100, piv.z * 100]))
 bpy.context.view_layer.update()
 
 if export:
-    fd = os.path.join(HERE, "fbx"); os.makedirs(fd, exist_ok=True)
+    if CAMPUS: manifest = manifest[:N]
+    fd = os.path.join(DEST, "fbx"); os.makedirs(fd, exist_ok=True)
     tris = 0
     for ob, m in zip([o for o in sc.objects if o.type == "MESH"], manifest):
         loc = ob.location.copy(); ob.location = (0, 0, 0)
@@ -80,8 +90,8 @@ if export:
         bpy.ops.export_scene.fbx(filepath=os.path.join(fd, ob.name + ".fbx"), use_selection=True, object_types={"MESH"}, use_mesh_modifiers=True,
                                  mesh_smooth_type="FACE", add_leaf_bones=False, bake_anim=False, apply_scale_options="FBX_SCALE_ALL")
         ob.location = loc
-    json.dump(dict(unit_cm=G.UNIT_CM, pieces=manifest), open(os.path.join(HERE, "manifest.json"), "w"), indent=1)
-    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(HERE, "EDU_RealEntrance.blend"), compress=True)
+    json.dump(dict(unit_cm=G.UNIT_CM, pieces=manifest), open(os.path.join(DEST, "manifest.json"), "w"), indent=1)
+    bpy.ops.wm.save_as_mainfile(filepath=os.path.join(DEST, "EDU_FieldZone.blend" if CAMPUS else "EDU_RealEntrance.blend"), compress=True)
     print("EXPORTED", len(manifest), "pieces", tris, "triangles")
 
 w = bpy.data.worlds.new("w"); sc.world = w; w.use_nodes = True
@@ -90,10 +100,12 @@ sun = bpy.data.objects.new("sun", bpy.data.lights.new("sun", "SUN")); sun.data.e
 sun.rotation_euler = (math.radians(50), 0, math.radians(200)); sc.collection.objects.link(sun)
 sc.render.engine = "BLENDER_EEVEE"; sc.render.resolution_x, sc.render.resolution_y = 1500, 1125
 sc.view_settings.view_transform = "Standard"; sc.render.image_settings.file_format = "JPEG"
-for i, (x, y, z, yaw, pitch, roll) in enumerate(solve["cams"]):
+if CAMPUS: sc.render.resolution_x, sc.render.resolution_y = 1112, 626
+for i, (x, y, z, axes, hfov) in enumerate([(*c["pos"], c["axes"], c["hfov"]) for c in solve.values()] if CAMPUS else
+                                         [(*c[:3], a, None) for c, a in zip(solve["cams"], solve["axes"])]):
     cam = bpy.data.objects.new("PhotoCam%d" % (i + 1), bpy.data.cameras.new("c")); sc.collection.objects.link(cam)
-    cam.data.sensor_width = 36; cam.data.lens = solve["f"] / 3648 * 36; cam.data.clip_end = 500
-    r, up, f = [Vector(a) for a in json.loads(json.dumps([list(map(float, v)) for v in solve["axes"][i]]))]
+    cam.data.sensor_width = 36; cam.data.lens = 18 / math.tan(math.radians(hfov / 2)) if CAMPUS else solve["f"] / 3648 * 36; cam.data.clip_end = 500
+    r, up, f = [Vector(a) for a in axes]
     R = Matrix([P(r) / S, P(up) / S, -P(f) / S]).transposed()
     cam.matrix_world = Matrix.Translation(P((x, y, z))) @ R.to_4x4()
     sc.camera = cam; sc.render.filepath = os.path.join(out, "model%d.jpg" % (i + 1)); bpy.ops.render.render(write_still=True)

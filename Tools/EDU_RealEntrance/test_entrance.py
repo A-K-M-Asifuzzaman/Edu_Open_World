@@ -12,6 +12,8 @@ APP, FEET = "EditorToolset.EditorAppToolset.", 90.0
 HERE = unreal.Paths.convert_relative_path_to_full(unreal.Paths.project_dir()) + "Tools/EDU_RealEntrance/"
 U = json.load(open(HERE + "manifest.json"))["unit_cm"]
 
+LEVEL = "/Game/EDU/Maps/L_EDU_RealEntrance"                              # ../EDU_RealCampus/test_campus.py reuses this file for its own level
+
 ROUTES = {  # name: (points, feet height at the end, tolerance cm)
     "forecourt to entrance doors": ([(-6, -11), (-4.6, -5.5), (-5.6, -1.2), (-5.6, 1.4)], -2.6, 8),
     "lower stair up to the walkway": ([(5.0, -2.4), (6.7, -2.75), (8.0, -4.1), (9.6, -5.8), (10.9, -6.35)], -1.17, 8),
@@ -25,7 +27,7 @@ WALLS = {  # name: (start, target behind the obstacle, axis, sign, limit in phot
     "free-standing wall": ((10.8, -3), (10.8, 2), 1, 1, -1.6), "kerb wall from road": ((14, -9), (14, -4), 1, 1, -7.3),
     "far kerb": ((14, -11), (14, -16), 1, -1, -12.8), "road top limit": ((34, -9.5), (40, -9.5), 0, 1, 36.6),
     "west limit": ((-20, -10), (-30, -10), 0, -1, -24.0), "south limit": ((-5, -12), (-5, -20), 1, -1, -14.7)}
-
+AREA = None                                                            # x0, x1, y0, y1, step: ground is probed on this grid
 
 STAND = {  # name: (standing point, point looked at)
     "forecourt, facing the canopy": ((-6, -11), (0, -5)), "under the canopy": ((-3, -4), (-5.6, 1)), "at the doors, looking out": ((-5.6, 1), (2, -8)),
@@ -45,7 +47,7 @@ def stats(dts):
 async def run(call_tool, part="walk"):
     res, lows, path = [], [], []
     world = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_editor_world()
-    assert world.get_path_name().startswith("/Game/EDU/Maps/L_EDU_RealEntrance"), "Open L_EDU_RealEntrance first"
+    assert world.get_path_name().startswith(LEVEL), "Open %s first" % LEVEL
     await call_tool(APP + "StartPIE", options={"playMode": "PlayMode_InViewPort", "warmupSeconds": 3})
     try:
         gw = unreal.get_editor_subsystem(unreal.UnrealEditorSubsystem).get_game_world()
@@ -113,6 +115,11 @@ async def run(call_tool, part="walk"):
             for n, (pts, z, tol) in ROUTES.items():
                 e, ok, _, _, v = await follow(pts, top=-.6 if "doors" in n or "windows" in n else 2.3)
                 check(n, ok and abs(e[2] - z) * U <= tol, {"reached": e, "arrived": ok, "expected_z": z, "speed": v})
+            if AREA:
+                x0, x1, y0, y1, d = AREA
+                pts = [(x0 + i * d, y0 + j * d) for i in range(int((x1 - x0) / d) + 1) for j in range(int((y1 - y0) / d) + 1)]
+                holes = [[round(x, 1), round(y, 1)] for x, y in pts if floor(x, y, 3.6) is None]             # starts above the highest ground
+                check("no holes in the ground", not holes, {"points": len(pts), "holes": holes[:12], "count": len(holes)})
             for n, (a, b, ax, sgn, lim) in WALLS.items():
                 e, _, _, _, _ = await follow([a, b], sprint=True, top=2.3 if a[0] > 8 else -.6)
                 p = at()
@@ -121,6 +128,15 @@ async def run(call_tool, part="walk"):
             await follow([(.1, -7), (.1, -3)], sprint=True, top=-1)
             near = min(math.dist(q, (.16, -4.77)) for q in path)
             check("column is solid (character slides around it)", near > .5, {"closest_to_axis": round(near, 2), "column_radius": .34})
+            pawn.set_actor_location(unreal.Vector(-11 * U, -6 * U, floor(-6, -11, -.6) * U + FEET + 5), False, True)
+            await asyncio.sleep(1)
+            z0, up = pawn.get_actor_location().z, 0
+            t = asyncio.ensure_future(call_tool("InputToolset.InputToolset.ApplyInput", request={"entries": [{"key": {"keyName": "SpaceBar"}, "value": {"x": 1, "y": 0, "z": 0}}], "durationSeconds": .4}))
+            end = asyncio.get_event_loop().time() + 2.5
+            while asyncio.get_event_loop().time() < end or not t.done():
+                up = max(up, pawn.get_actor_location().z - z0)
+                await asyncio.sleep(0)
+            check("jump and land", up > 60 and abs(pawn.get_actor_location().z - z0) < 8, {"height_cm": round(up), "camera_follows": round((pc.player_camera_manager.get_camera_location() - pawn.get_actor_location()).length())})
             check("never fell through the ground", min(lows) > -3.4, min(lows))
         else:
             tick = unreal.register_slate_post_tick_callback(lambda dt: frames.append((label[0], dt)))

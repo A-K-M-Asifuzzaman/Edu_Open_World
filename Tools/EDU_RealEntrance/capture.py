@@ -53,6 +53,8 @@ async def matching(call_tool, out, cams):
     """Views from the solved video camera positions. cams = contents of video_cameras.json"""
     async def go(gw, pc, pawn):
         pawn.set_actor_hidden_in_game(True)
+        for a in unreal.GameplayStatics.get_all_actors_with_tag(gw, "PlaceName"):      # campus level only: name plates are not part of the campus
+            a.set_actor_hidden_in_game(True)
         cam = [a for a in unreal.GameplayStatics.get_all_actors_of_class(gw, unreal.CameraActor) if "PhotoCamera" in a.get_actor_label()][0]  # Play copy: the level is not changed
         cam.camera_component.set_mobility(unreal.ComponentMobility.MOVABLE)
         for n, c in cams.items():

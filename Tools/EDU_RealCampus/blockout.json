@@ -1,0 +1,359 @@
+[
+ {
+  "name": "01_Wooded_hill_with_garden_path",
+  "title": "Wooded hill with garden path",
+  "material": "OutlineInferred",
+  "outline": "inferred",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -6300.0,
+   2800.0,
+   -336.2941265106201
+  ],
+  "label_cm": [
+   -5887.5,
+   2818.75,
+   957.1941375732422
+  ]
+ },
+ {
+  "name": "02_Playing_field",
+  "title": "Playing field",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   -4850.0,
+   -914.9999618530273,
+   -477.02646255493164
+  ],
+  "label_cm": [
+   -4602.222222222222,
+   -767.7777777777777,
+   494.4693088531494
+  ]
+ },
+ {
+  "name": "03_Courts__paved",
+  "title": "Courts, paved",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -8800.0,
+   -1250.0,
+   -473.9999771118164
+  ],
+  "label_cm": [
+   -8800.0,
+   -1250.0,
+   298.9999771118164
+  ]
+ },
+ {
+  "name": "04_Road",
+  "title": "Road (slopes down to the south)",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   -1304.9999237060547,
+   3334.9998474121094,
+   -230.48913478851318
+  ],
+  "label_cm": [
+   -1350.0,
+   3319.9999999999995,
+   855.0154685974121
+  ]
+ },
+ {
+  "name": "05_Forecourt",
+  "title": "Forecourt",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   -1319.9999809265137,
+   -115.00000953674316,
+   -473.6999988555908
+  ],
+  "label_cm": [
+   -1248.75,
+   44.99999999999999,
+   535.533857345581
+  ]
+ },
+ {
+  "name": "06_Walkway__stairs__landings",
+  "title": "Walkway, stairs, landings",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   -750.0,
+   2435.0000381469727,
+   -290.9749984741211
+  ],
+  "label_cm": [
+   -767.5,
+   2260.0,
+   774.494218826294
+  ]
+ },
+ {
+  "name": "07_Paved_strip_with_potted_plants",
+  "title": "Paved strip with potted plants",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   -1550.0,
+   -2200.0,
+   -476.7911911010742
+  ],
+  "label_cm": [
+   -1550.0,
+   -2200.0,
+   281.1764717102051
+  ]
+ },
+ {
+  "name": "08_Lower_grass_with_planters",
+  "title": "Lower grass with planters",
+  "material": "OutlineInferred",
+  "outline": "inferred",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   575.0,
+   3525.0,
+   -480.0000190734863
+  ],
+  "label_cm": [
+   562.5,
+   3482.5000000000005,
+   290.00000953674316
+  ]
+ },
+ {
+  "name": "09_Amphitheatre",
+  "title": "Amphitheatre",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   1164.9999618530273,
+   1105.0000190734863,
+   -480.0000190734863
+  ],
+  "label_cm": [
+   1206.0,
+   1090.0,
+   430.0000190734863
+  ]
+ },
+ {
+  "name": "10_Roof_terrace_above_window_wall",
+  "title": "Roof terrace above window wall",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   469.9999809265137,
+   720.0000286102295,
+   -469.9999809265137
+  ],
+  "label_cm": [
+   453.3333333333333,
+   740.0,
+   750.0
+  ]
+ },
+ {
+  "name": "11_Two_storey_block",
+  "title": "Two-storey block (flat roof)",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   605.0000190734863,
+   -1614.9999618530273,
+   -480.0000190734863
+  ],
+  "label_cm": [
+   633.3333333333333,
+   -1531.6666666666667,
+   1020.0000286102295
+  ]
+ },
+ {
+  "name": "12_Canopy",
+  "title": "Canopy",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   25.0,
+   -560.0000381469727,
+   189.9999976158142
+  ],
+  "label_cm": [
+   30.000000000000004,
+   -617.5000000000001,
+   380.0000071525574
+  ]
+ },
+ {
+  "name": "13_Metal_roof_hall_1",
+  "title": "Metal-roof hall 1",
+  "material": "OutlineInferred",
+  "outline": "inferred",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   2300.0,
+   -1654.9999237060547,
+   -480.0000190734863
+  ],
+  "label_cm": [
+   2312.5,
+   -1650.0,
+   980.0000190734863
+  ]
+ },
+ {
+  "name": "14_Metal_roof_hall_2",
+  "title": "Metal-roof hall 2",
+  "material": "OutlineInferred",
+  "outline": "inferred",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   4200.0,
+   -2050.0,
+   -480.0000190734863
+  ],
+  "label_cm": [
+   4200.0,
+   -2050.0,
+   980.0000190734863
+  ]
+ },
+ {
+  "name": "15_Guard_house",
+  "title": "Guard house (green roof)",
+  "material": "Known",
+  "outline": "seen clearly in several views",
+  "height": "estimated from solved cameras",
+  "location_cm": [
+   -2565.0001525878906,
+   1725.0,
+   -259.99999046325684
+  ],
+  "label_cm": [
+   -2555.0,
+   1714.9999999999998,
+   554.9999952316284
+  ]
+ },
+ {
+  "name": "16_Basketball_half_court_14_x_15",
+  "title": "Basketball half court 14 x 15",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -8710.000610351562,
+   -1825.0,
+   -469.9999809265137
+  ],
+  "label_cm": [
+   -8712.5,
+   -1825.0,
+   304.9999713897705
+  ]
+ },
+ {
+  "name": "17_Badminton_13_4_x_6_1",
+  "title": "Badminton 13.4 x 6.1",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -8715.00015258789,
+   -340.00000953674316,
+   -469.9999809265137
+  ],
+  "label_cm": [
+   -8712.5,
+   -337.5,
+   304.9999713897705
+  ]
+ },
+ {
+  "name": "18_Green_platform",
+  "title": "Green platform",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -6860.0006103515625,
+   -104.99999523162842,
+   -458.62369537353516
+  ],
+  "label_cm": [
+   -6857.5,
+   -112.5,
+   406.50603771209717
+  ]
+ },
+ {
+  "name": "19_White_stepped_platform",
+  "title": "White stepped platform",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -6750.0,
+   -2459.9998474121094,
+   -477.0029544830322
+  ],
+  "label_cm": [
+   -6740.000000000001,
+   -2457.5,
+   320.98822593688965
+  ]
+ },
+ {
+  "name": "20_Covered_stage",
+  "title": "Covered stage",
+  "material": "OutlineInferred",
+  "outline": "inferred",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -10644.999694824219,
+   -1150.0,
+   -469.9999809265137
+  ],
+  "label_cm": [
+   -10697.5,
+   -1125.0,
+   879.9999713897705
+  ]
+ },
+ {
+  "name": "21_Slide_and_side_stairs",
+  "title": "Slide and side stairs",
+  "material": "HeightPlaceholder",
+  "outline": "seen clearly in several views",
+  "height": "PLACEHOLDER, not measured",
+  "location_cm": [
+   -7825.0,
+   1500.0,
+   -336.2941265106201
+  ],
+  "label_cm": [
+   -7825.0,
+   1500.0,
+   987.1941089630127
+  ]
+ }
+]
