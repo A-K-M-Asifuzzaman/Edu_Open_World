@@ -1,0 +1,519 @@
+{
+ "source": "Poly Haven, official API and dl.polyhaven.org",
+ "downloaded": "2026-12-27",
+ "total_bytes": 119266032,
+ "assets": [
+  {
+   "id": "kloofendal_overcast_puresky",
+   "name": "Kloofendal Overcast (Pure Sky)",
+   "page": "https://polyhaven.com/a/kloofendal_overcast_puresky",
+   "authors": {
+    "Greg Zaal": "All"
+   },
+   "published": "2023-07-28",
+   "version_files_hash": "f3d1fee9ab7e14cc43e9da35244c7460c795dd31",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "4k",
+   "planned_use": "Default sky: thin layered cloud",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 16953534,
+   "files": [
+    {
+     "file": "kloofendal_overcast_puresky_4k.hdr",
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_overcast_puresky_4k.hdr",
+     "bytes": 16953534,
+     "md5": "6678d8e9a87f9b8cdfc4fc4038591d59",
+     "sha256": "77ade807bd208195073a51b970dea574fa70cd80cf666aeedf5cd416ab5c8abd"
+    }
+   ]
+  },
+  {
+   "id": "kloofendal_38d_partly_cloudy_puresky",
+   "name": "Kloofendal 38d Partly Cloudy (Pure Sky)",
+   "page": "https://polyhaven.com/a/kloofendal_38d_partly_cloudy_puresky",
+   "authors": {
+    "Greg Zaal": "Original",
+    "Jarod Guest": "Sky edits"
+   },
+   "published": "2022-11-07",
+   "version_files_hash": "6de64489e7b408f8b3ab416b06ceaf5f45d8bc6f",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "4k",
+   "planned_use": "Sky to compare",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 20462635,
+   "files": [
+    {
+     "file": "kloofendal_38d_partly_cloudy_puresky_4k.hdr",
+     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/4k/kloofendal_38d_partly_cloudy_puresky_4k.hdr",
+     "bytes": 20462635,
+     "md5": "f0e9e19f824767c92f36d2af7ae605b8",
+     "sha256": "257fa01e23f33197156c4d69234a89111b143f747c8f1a356846256b747d150e"
+    }
+   ]
+  },
+  {
+   "id": "concrete_floor_worn_001",
+   "name": "Concrete Floor Worn 001",
+   "page": "https://polyhaven.com/a/concrete_floor_worn_001",
+   "authors": {
+    "Dimitrios Savva": "Photography",
+    "Rico Cilliers": "Processing"
+   },
+   "published": "2021-08-03",
+   "version_files_hash": "e3d93fd423c3db5bbc000a930cc8b9d770187ce4",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Forecourt, ledges",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 2663395,
+   "files": [
+    {
+     "file": "concrete_floor_worn_001_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_diff_2k.jpg",
+     "bytes": 482906,
+     "md5": "6a3645f19f2ac4b7f60f43419c5d09ec",
+     "sha256": "e29b45cdcd6d02fae3c087c456196ffa750779a9b62e7071aa3831dc322a0cc4"
+    },
+    {
+     "file": "concrete_floor_worn_001_nor_dx_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_nor_dx_2k.jpg",
+     "bytes": 864456,
+     "md5": "082dbaf998c74dfb8e1d801e912524d0",
+     "sha256": "b2c2dfb210c08b3308eb03549f6c0cdb2d34523c2f1d384baa4cdb688222a219"
+    },
+    {
+     "file": "concrete_floor_worn_001_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_arm_2k.jpg",
+     "bytes": 649883,
+     "md5": "ed519bf68bcf8581447a9d3fbc1e8c45",
+     "sha256": "f239a75b8b816ceb85058933b6115e0fcd92e4709e9210e2b4f834f47d9fa7c6"
+    },
+    {
+     "file": "concrete_floor_worn_001_disp_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_floor_worn_001/concrete_floor_worn_001_disp_2k.jpg",
+     "bytes": 666150,
+     "md5": "6e46161e741bf9a18e8f96d1def46f03",
+     "sha256": "793a833047c28b17344ca7543c32de39fb5d86d17e33ab380cf8639040d3a637"
+    }
+   ]
+  },
+  {
+   "id": "asphalt_04",
+   "name": "Asphalt 04",
+   "page": "https://polyhaven.com/a/asphalt_04",
+   "authors": {
+    "Jenelle van Heerden": "Processing",
+    "Sergej Majboroda": "Photography"
+   },
+   "published": "2023-11-16",
+   "version_files_hash": "26e1e0e364666ffa6d5c90795fb911eefa08ea57",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Road",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 12938011,
+   "files": [
+    {
+     "file": "asphalt_04_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_diff_2k.jpg",
+     "bytes": 3999385,
+     "md5": "a9c6f84cfd568368607898351fce9b51",
+     "sha256": "e02ac16d23ea97008c2507cf58bfad7c18a3b5933b5bdea14f7f90f33a784976"
+    },
+    {
+     "file": "asphalt_04_nor_dx_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_nor_dx_2k.jpg",
+     "bytes": 4577649,
+     "md5": "25cb8c968ac127b059073bf5bc624a29",
+     "sha256": "2f93f842f2b346a8e3488b3674f5e1a271c898cf9341c044c164841b87060037"
+    },
+    {
+     "file": "asphalt_04_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_arm_2k.jpg",
+     "bytes": 2548131,
+     "md5": "86aa0c868aa1a4c3a0bc0e96732b506a",
+     "sha256": "c302965bb3c3efc151215a797b9996e941d68f1f167c514f15fb008bdcac2479"
+    },
+    {
+     "file": "asphalt_04_disp_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_04/asphalt_04_disp_2k.jpg",
+     "bytes": 1812846,
+     "md5": "b5eec308b9a246373c254037dc9f4ed5",
+     "sha256": "8cd3db77f2d618cb0c6ed46f043355541cc9e2b725fa335d10e0d2b0511f0aea"
+    }
+   ]
+  },
+  {
+   "id": "concrete_moss",
+   "name": "Concrete Moss",
+   "page": "https://polyhaven.com/a/concrete_moss",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "published": "2024-10-24",
+   "version_files_hash": "06e150cbaace0460740cf8a174c2133fddb509f8",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Moss",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 8600361,
+   "files": [
+    {
+     "file": "concrete_moss_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_moss/concrete_moss_diff_2k.jpg",
+     "bytes": 2777857,
+     "md5": "34bb7b9e49db2e3a36387398fcb13835",
+     "sha256": "764e43763490672a2067d3bd644ab0602a9d477533e598bcc0e3b3b01d8b937a"
+    },
+    {
+     "file": "concrete_moss_nor_dx_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_moss/concrete_moss_nor_dx_2k.jpg",
+     "bytes": 3724584,
+     "md5": "7aa941f1361cb6ae99eb43ee9d525e41",
+     "sha256": "1cee0e890d6ab51cf21487c9719276d225b91e9397e62a1ff86b4438fe4d5113"
+    },
+    {
+     "file": "concrete_moss_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_moss/concrete_moss_arm_2k.jpg",
+     "bytes": 1437824,
+     "md5": "fb9b2faec03536e5b93582296573910a",
+     "sha256": "f1bcb619fa41bfb5e7a575424b8a929a34ab93afe5f9575904ffb76f427042c5"
+    },
+    {
+     "file": "concrete_moss_disp_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_moss/concrete_moss_disp_2k.jpg",
+     "bytes": 660096,
+     "md5": "0e26238b688535510a260a18056d00b1",
+     "sha256": "3b8ecf65d274cd0c7674b6266f894194a30df829377a7e4888f7663b00dfab02"
+    }
+   ]
+  },
+  {
+   "id": "forrest_ground_03",
+   "name": "Forest Ground 03",
+   "page": "https://polyhaven.com/a/forrest_ground_03",
+   "authors": {
+    "Rob Tuytel": "All"
+   },
+   "published": "2018-12-14",
+   "version_files_hash": "c49b32586b5ba1abda47c1180d540d91aa18102d",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Dry soil",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 12872599,
+   "files": [
+    {
+     "file": "forrest_ground_03_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_03/forrest_ground_03_diff_2k.jpg",
+     "bytes": 3522953,
+     "md5": "605bfa541b0d406bcf88a16a8c82b821",
+     "sha256": "187a8e33773473939c0e85b5e10ae94eb9e8d91463ab8b74e122d833d2d84dc6"
+    },
+    {
+     "file": "forrest_ground_03_nor_dx_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_03/forrest_ground_03_nor_dx_2k.jpg",
+     "bytes": 6879651,
+     "md5": "2dcfa9e2052c8f6063f9af85ce6d0793",
+     "sha256": "402760ca02f29d9863081fb834a2eb114b175f60607abf7a3ea84890071b4004"
+    },
+    {
+     "file": "forrest_ground_03_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_03/forrest_ground_03_arm_2k.jpg",
+     "bytes": 1249511,
+     "md5": "905e52f65336525f23a64529d42b5018",
+     "sha256": "1833458cb36e03ab3a4024b6c330f9e1ef6191d9fd841e1b59634267516a7a3c"
+    },
+    {
+     "file": "forrest_ground_03_disp_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_03/forrest_ground_03_disp_2k.jpg",
+     "bytes": 1220484,
+     "md5": "9f4313598fa4a11a988607cd7c2b34f5",
+     "sha256": "306710e18fb0bd35ef74ee5931d3781373ea5c870409b2084b5da0801cd23da5"
+    }
+   ]
+  },
+  {
+   "id": "leafy_grass",
+   "name": "Leafy Grass",
+   "page": "https://polyhaven.com/a/leafy_grass",
+   "authors": {
+    "Charlotte Baglioni": "All"
+   },
+   "published": "2023-05-27",
+   "version_files_hash": "90fd49a21ddface404d32d9956c3a9f3ca8e0679",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Field",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 17477580,
+   "files": [
+    {
+     "file": "leafy_grass_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+     "bytes": 4766204,
+     "md5": "8014f4dace676a62ed71b3dd76119dae",
+     "sha256": "8e1c6d21365d4b89bc5a35ab664da98a78dbc3ab9ba6100474881c8619a5b113"
+    },
+    {
+     "file": "leafy_grass_nor_dx_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_dx_2k.jpg",
+     "bytes": 6049495,
+     "md5": "82936efe4dd20543414cb55d47a9f53c",
+     "sha256": "6ad4b29842cb68dd4ccadeaa14f76cc52e7717eded3bac41e537a166be07356b"
+    },
+    {
+     "file": "leafy_grass_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_arm_2k.jpg",
+     "bytes": 4116600,
+     "md5": "64f2eb364e806301df19edc7a67d65bb",
+     "sha256": "70d61c669fe9d186a84f5bb50e8a337083014d7e46534306a89d47d48fd5eb0e"
+    },
+    {
+     "file": "leafy_grass_disp_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_disp_2k.jpg",
+     "bytes": 2545281,
+     "md5": "9c0a5f6c375be590bda0c28e2c1dfa2a",
+     "sha256": "de34be0f135a3c92fe6e55cca9501a4cc40e02e84de9cc4c7fefded1da5bd3f3"
+    }
+   ]
+  },
+  {
+   "id": "leaves_forest_ground",
+   "name": "Leaves Forest Ground",
+   "page": "https://polyhaven.com/a/leaves_forest_ground",
+   "authors": {
+    "Dario Barresi": "Processing",
+    "Dimitrios Savva": "Photography"
+   },
+   "published": "2022-06-23",
+   "version_files_hash": "97ad42596a73dd3dcf0f7dc6fdf9070a382a1f9c",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Fallen leaves",
+   "triangles": null,
+   "integrated_in_unreal": false,
+   "bytes": 14743132,
+   "files": [
+    {
+     "file": "leaves_forest_ground_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaves_forest_ground/leaves_forest_ground_diff_2k.jpg",
+     "bytes": 4253470,
+     "md5": "9adf3721c2a5ce011e1184762e8c1a8d",
+     "sha256": "bda0ffc30570af7c067a3d6922cb1c7f31ada4fcece24b8f2cc4c5dde742e22c"
+    },
+    {
+     "file": "leaves_forest_ground_nor_dx_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaves_forest_ground/leaves_forest_ground_nor_dx_2k.jpg",
+     "bytes": 5264802,
+     "md5": "02c1725429b0da9933a887899800fa74",
+     "sha256": "25f681a31235c38a94aeb74a612d0acc991272dee456c583d8047f02685388cc"
+    },
+    {
+     "file": "leaves_forest_ground_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaves_forest_ground/leaves_forest_ground_arm_2k.jpg",
+     "bytes": 3601680,
+     "md5": "90bae07acc5c44fb63d0648e815b1869",
+     "sha256": "95a3652c4af181225d90f9c22f6bc1e8401073f41cf8ae42c7f929802ce64f5f"
+    },
+    {
+     "file": "leaves_forest_ground_disp_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaves_forest_ground/leaves_forest_ground_disp_2k.jpg",
+     "bytes": 1623180,
+     "md5": "e863443345153addf6dc45209e9ee49d",
+     "sha256": "650715638501c43af1524accdbe2ecafd24e0103e37aad341cf307a322836c51"
+    }
+   ]
+  },
+  {
+   "id": "fern_02",
+   "name": "Fern 02",
+   "page": "https://polyhaven.com/a/fern_02",
+   "authors": {
+    "Rob Tuytel": "scanning",
+    "Rico Cilliers": "modeling"
+   },
+   "published": "2022-05-27",
+   "version_files_hash": "36e2a53d7f23f422640ad368c1f27745de2fef82",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Garden plants",
+   "triangles": 6232,
+   "integrated_in_unreal": false,
+   "bytes": 3393249,
+   "files": [
+    {
+     "file": "fern_02_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/fern_02/fern_02_2k.gltf",
+     "bytes": 6899,
+     "md5": "904c73900125e017f5e76ac1cdd906fe",
+     "sha256": "50540d37531f93fd693d5340d5b3095c9d6d2834fa05c74bea797d54f290cb6a"
+    },
+    {
+     "file": "textures/fern_02_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fern_02/fern_02_diff_2k.jpg",
+     "bytes": 993703,
+     "md5": "ba8bbb9dc9ff55bdc081565cd926d776",
+     "sha256": "9ee18172170728050871772e2cd6d8d37b52f9138e61b49b04486623f9caf84b"
+    },
+    {
+     "file": "textures/fern_02_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fern_02/fern_02_arm_2k.jpg",
+     "bytes": 850856,
+     "md5": "7f7b46e813a3cb4811405191de0ecdce",
+     "sha256": "1eaf9bd29e2d83a77ca5d89bdddebcd9216b8b4ba244644580fe5b89bbe713f1"
+    },
+    {
+     "file": "fern_02.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/fern_02/fern_02.bin",
+     "bytes": 176176,
+     "md5": "c061e9255f7d36ae9ce0e92ef3e100b2",
+     "sha256": "fe1abb762bcbbc7ad9e86925c8080437a62add257d9280e9142fdc85c226e64c"
+    },
+    {
+     "file": "textures/fern_02_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/fern_02/fern_02_nor_gl_2k.jpg",
+     "bytes": 1365615,
+     "md5": "00936dff4661dc9fe1f2fbe6c000615a",
+     "sha256": "dfe1ac4a428d21f7c134411500177d66b8dd800c8fec6f0040c50f44414a777b"
+    }
+   ]
+  },
+  {
+   "id": "shrub_04",
+   "name": "Shrub 04",
+   "page": "https://polyhaven.com/a/shrub_04",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "published": "2024-02-06",
+   "version_files_hash": "e2ec49df49d4a6ee25e245f493249e07a42a9b7d",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Garden plants, leaf pictures",
+   "triangles": 47813,
+   "integrated_in_unreal": false,
+   "bytes": 4388549,
+   "files": [
+    {
+     "file": "shrub_04_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/shrub_04/shrub_04_2k.gltf",
+     "bytes": 2882,
+     "md5": "7a6f451aea5cc9bae36ce9b027dc25cf",
+     "sha256": "4dee67a480bdcf0f63f3144aea4de00943833e18c576086ffc4ee7b9f82017ed"
+    },
+    {
+     "file": "textures/shrub_04_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/shrub_04/shrub_04_arm_2k.jpg",
+     "bytes": 1005689,
+     "md5": "f37749dbbfe57024799df7b96f896643",
+     "sha256": "030c84b34ed22469c281310d2b18c298892f78d25518be061e8f0fe22e7423d7"
+    },
+    {
+     "file": "shrub_04.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/shrub_04/shrub_04.bin",
+     "bytes": 749084,
+     "md5": "987a672e598f9dc04b6d23cb8f36d697",
+     "sha256": "cb442c39682e54cc63f912aa78ab17a03566f947a61adbbbaaa6473166744f01"
+    },
+    {
+     "file": "textures/shrub_04_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/shrub_04/shrub_04_nor_gl_2k.jpg",
+     "bytes": 1428577,
+     "md5": "ca4ecc50015a85e38675a4967e843485",
+     "sha256": "dd2a0aea75996a390f10fd82aa24166263713d02c42ff68edaaaf7d0a884f5eb"
+    },
+    {
+     "file": "textures/shrub_04_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/shrub_04/shrub_04_diff_2k.jpg",
+     "bytes": 1202317,
+     "md5": "76f10cb443bc5964ec9484cfea474196",
+     "sha256": "a45e95f3c78c31a1d411c58232089bd472bb31ebe146ba4237c3f1a930f49fc9"
+    }
+   ]
+  },
+  {
+   "id": "grass_bermuda_01",
+   "name": "Grass Bermuda 01",
+   "page": "https://polyhaven.com/a/grass_bermuda_01",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "published": "2022-04-15",
+   "version_files_hash": "323cb789e567505e39afaf9b36b51dcb9d39bbd8",
+   "licence": "CC0 1.0",
+   "licence_page": "https://polyhaven.com/license",
+   "cc0_stated_on_asset_page": true,
+   "resolution": "2k",
+   "planned_use": "Short grass",
+   "triangles": 223596,
+   "integrated_in_unreal": false,
+   "bytes": 4772987,
+   "files": [
+    {
+     "file": "grass_bermuda_01_2k.gltf",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/grass_bermuda_01/grass_bermuda_01_2k.gltf",
+     "bytes": 32912,
+     "md5": "9d5408f29b56cea1dccaa6e10f1c15c1",
+     "sha256": "52e20d25fc126ebb59e724b49baff7a38737d33ce2a245a39796647e8d0b9f34"
+    },
+    {
+     "file": "textures/grass_bermuda_01_nor_gl_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/grass_bermuda_01/grass_bermuda_01_nor_gl_2k.jpg",
+     "bytes": 2556691,
+     "md5": "95ce5f93d1acf2844129597d132ea9ae",
+     "sha256": "d8a16471065a1206e455d0c4128694b56d265d7cb9908718fc83c581fddb1dc8"
+    },
+    {
+     "file": "textures/grass_bermuda_01_diff_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/grass_bermuda_01/grass_bermuda_01_diff_2k.jpg",
+     "bytes": 494673,
+     "md5": "16d1d5cccc2966fff5abeeb2e91b44a2",
+     "sha256": "30183c203739dee9812b70f21916fcdcd88719dcfe4fa3270d8ce208369ec933"
+    },
+    {
+     "file": "textures/grass_bermuda_01_arm_2k.jpg",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/2k/grass_bermuda_01/grass_bermuda_01_arm_2k.jpg",
+     "bytes": 1656451,
+     "md5": "9410e1cda53af41a242399ea257d9f23",
+     "sha256": "ab8f1a577b768906222f52c7e51855408c795e497344b15e337bf87ec0aabd1f"
+    },
+    {
+     "file": "grass_bermuda_01.bin",
+     "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/8k/grass_bermuda_01/grass_bermuda_01.bin",
+     "bytes": 32260,
+     "md5": "2940aa3405004b62983fd70bede8e47f",
+     "sha256": "b98be48b43afb9d57f6c722d918a49996635064b829b16dc14ef4a48c0f04dae"
+    }
+   ]
+  }
+ ]
+}

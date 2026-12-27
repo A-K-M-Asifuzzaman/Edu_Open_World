@@ -1,0 +1,7 @@
+{"note":"Marked by hand 27 Dec 2026 BEFORE the 2021 geometry was modelled; pixels in 1112 x 626 frames. Never used for fitting.",
+"points":{
+ "V1 0:07":{"block step, front edge":[61.8,296.2],"block front corner at canopy":[418.4,291.5],"block inner corner at canopy":[440.1,267.0],"block north-west corner":[666.6,264.9],"block north-west corner, rear":[644.1,247.1],"terrace south-east corner":[75.3,366.9]},
+ "V2 0:46":{"block step, front edge":[43.5,284.8],"block north-west corner":[567.4,239.8],"terrace south-east corner":[65.0,356.1]},
+ "V1 0:46":{"terrace south-east corner":[300.3,372.4],"canopy fold beam, low end":[591.7,342.0]}},
+"canopy_far_edge_lines":{"V1 0:07":[[445.6,286.8],[561.0,285.0],[637.6,284.5]],"V2 0:46":[[454.0,262.0],[581.3,253.7]]},
+"canopy_fold_lines":{"V2 0:46":[[400.9,283.3],[465.6,268.2]]}}

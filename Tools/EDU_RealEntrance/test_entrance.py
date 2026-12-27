@@ -5,6 +5,7 @@ Points are in photo units (see entrance_geometry.py); feet heights are compared 
 import asyncio
 import json
 import math
+import time
 
 import unreal
 
@@ -113,8 +114,8 @@ async def run(call_tool, part="walk"):
             check("spawn on forecourt", math.dist(p[:2], (-6, -11.2)) < .5 and abs(p[2] - floor(p[0], p[1], 0)) < .05,
                   [p, pawn.get_class().get_name(), pc.get_class().get_name()])
             for n, (pts, z, tol) in ROUTES.items():
-                e, ok, _, _, v = await follow(pts, top=-.6 if "doors" in n or "windows" in n else 2.3)
-                check(n, ok and abs(e[2] - z) * U <= tol, {"reached": e, "arrived": ok, "expected_z": z, "speed": v})
+                e, ok, fps, low, v = await follow(pts, top=-.6 if "doors" in n or "windows" in n else 2.3)
+                check(n, ok and abs(e[2] - z) * U <= tol, {"reached": e, "arrived": ok, "expected_z": z, "speed": v, "fps": fps, "lowest_fps": low})
             if AREA:
                 x0, x1, y0, y1, d = AREA
                 pts = [(x0 + i * d, y0 + j * d) for i in range(int((x1 - x0) / d) + 1) for j in range(int((y1 - y0) / d) + 1)]
@@ -139,7 +140,13 @@ async def run(call_tool, part="walk"):
             check("jump and land", up > 60 and abs(pawn.get_actor_location().z - z0) < 8, {"height_cm": round(up), "camera_follows": round((pc.player_camera_manager.get_camera_location() - pawn.get_actor_location()).length())})
             check("never fell through the ground", min(lows) > -3.4, min(lows))
         else:
-            tick = unreal.register_slate_post_tick_callback(lambda dt: frames.append((label[0], dt)))
+            last = [time.perf_counter()]
+
+            def frame(_):                                                  # own clock: the engine's frame time stops at 125 ms
+                now = time.perf_counter()
+                frames.append((label[0], now - last[0]))
+                last[0] = now
+            tick = unreal.register_slate_post_tick_callback(frame)
             try:
                 for n, (a, b) in STAND.items():
                     pawn.set_actor_location(unreal.Vector(a[1] * U, a[0] * U, floor(*a, 2.3 if a[0] > 8 else -.6) * U + FEET + 5), False, True)

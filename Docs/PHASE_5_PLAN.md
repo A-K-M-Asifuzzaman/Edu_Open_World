@@ -1,6 +1,6 @@
 # Phase 5 plan: entrance update and next reconstruction order
 
-27 December 2026. **Planning only. Nothing was modelled, and no level was changed.**
+27 December 2026. **This is the plan as approved. Milestone 5 has since been built and accepted: [ENTRANCE_2021.md](ENTRANCE_2021.md).** Sections 1 to 3 describe the state before it.
 
 **This project is a historical reconstruction, not a record of the campus in 2026.** The newest usable view was published in August 2022. Two public photographs from May 2023 show only people and an event backdrop. No 2024–2026 view was found.
 
@@ -9,8 +9,8 @@
 | Reference date: December 2021 | Approved by the project owner |
 | Keep the original 2017 entrance model | Approved |
 | Correct the canopy and the L-shaped two-storey block first | Approved |
-| Manual review of `L_EDU_Campus` | **Pending** |
-| Start of modelling | **Not approved yet** |
+| Start of modelling, Milestone 5 | Approved |
+| Finished milestone | Accepted after the owner's walkthrough |
 
 "December 2021" is when video V1 was published (5 December). It was filmed on or before that day; the exact date is not stated.
 

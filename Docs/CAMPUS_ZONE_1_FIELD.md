@@ -1,6 +1,6 @@
 # Campus zone 1: playing field, guard house and EDU letters
 
-27 December 2026. Level: `/Game/EDU/Maps/L_EDU_Campus`. **Historical reconstruction.** Reference date: December 2021. It does not show verified 2026 conditions. The entrance in this level still has its 2017 appearance.
+27 December 2026. Level: `/Game/EDU/Maps/L_EDU_Campus`. **Historical reconstruction.** Reference date: December 2021. It does not show verified 2026 conditions. The entrance in this level was updated to December 2021 later the same day: [ENTRANCE_2021.md](ENTRANCE_2021.md). This report describes the level before that update.
 
 This is a reconstruction from video, not a survey. **The overall scale is unverified and may be wrong by about 7%.** No size here was measured on site.
 
@@ -36,7 +36,7 @@ V1 is the 2021 video and V2 the 2022 video in [EDU_VIDEO_REFERENCES.md](EDU_VIDE
 
 Each piece also carries a grade in `Tools/EDU_RealCampus/manifest.json`: 21 pieces are B (seen clearly), 3 are C (estimated) and 1 is D (assumed). None is A (measured).
 
-**Three B grades are too generous**, because they cover hidden parts. Read them as C until the tags are updated in the next modelling milestone: `GuardHouse_Walls` (sides and back assumed), `Bank_Path` (east end continued by estimate) and `Field_Grass` (east end not seen from above).
+**Three B grades are too generous**, because they cover hidden parts. They were corrected to C in Unreal with Milestone 5: `GuardHouse_Walls` (sides and back assumed), `Bank_Path` (east end continued by estimate) and `Field_Grass` (east end not seen from above).
 
 The place names floating in the level are labels for visitors. They do not exist on the campus. "Guard house", "Playing field" and "Garden" are our descriptions, not official names.
 
@@ -59,8 +59,8 @@ The video frames themselves are copyrighted, so they are not shown here. Open [V
 
 ## 4. Known differences
 
-1. **The entrance is still the 2017 version.** The 2021 video shows a yellow speed hump, a cycad in the planter and a banner, and no red line.
-2. **The entrance has two shape errors, seen from above.** The rear of the canopy extends too far back, by about 9 m at one corner, and the two-storey block has the wrong outline. See [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
+1. **Fixed in Milestone 5.** The entrance was still the 2017 version. The 2021 video shows a yellow speed hump, a cycad in the planter and a banner, and no red line.
+2. **Fixed in Milestone 5.** The entrance had two shape errors, seen from above. The rear of the canopy extends too far back, by about 9 m at one corner, and the two-storey block has the wrong outline. See [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
 3. The EDU letters sit slightly higher in the model than in the video at 0:13.
 4. Trees and plants are simple shapes, not the real species.
 5. The sign's typeface, the pole height and the ground above the letters are guesses.

@@ -1,0 +1,733 @@
+{
+ "unit_cm": 145.0,
+ "pieces": [
+  {
+   "name": "E21_Canopy_NorthBeam",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Long folded beam, tip to the block roof. Same line as 2017; the rear end is now seen from above",
+   "materials": [
+    "white",
+    "joint"
+   ],
+   "location_cm": [
+    63.73419761657715,
+    -71.46003246307373,
+    34.34759974479675
+   ],
+   "triangles": 788
+  },
+  {
+   "name": "E21_Canopy_SouthEdge",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Level edge beam on the wing wall; line from above, height from 2017 photo 2",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    51.18911266326904,
+    -1188.5379791259766,
+    79.75000143051147
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "E21_Canopy_RearEdge",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Level edge beam along the rear arm of the block; line from above, height from 2017 photo 2",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    848.1759071350098,
+    -813.1827354431152,
+    65.24999737739563
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "E21_Canopy_RidgeBeam",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Sloping box beam under the ridge, from the column head to the rear south corner; its last part is hidden behind the brick block",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    11.53113842010498,
+    -661.0949039459229,
+    54.77374792098999
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "E21_Canopy_GlassSouth",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Glass panel with its grid of bars. Grid spacing 1.04 x 0.58 m, measured in V1 0:37 and 0:10",
+   "materials": [
+    "canopyglass",
+    "canopybelow",
+    "white2"
+   ],
+   "location_cm": [
+    -71.77503108978271,
+    -580.0000190734863,
+    116.29562377929688
+   ],
+   "triangles": 1648
+  },
+  {
+   "name": "E21_Canopy_GlassNorth",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Glass panel with its grid of bars. Grid spacing 1.04 x 0.58 m, measured in V1 0:37 and 0:10",
+   "materials": [
+    "canopyglass",
+    "canopybelow",
+    "white2"
+   ],
+   "location_cm": [
+    82.64999389648438,
+    -580.0000190734863,
+    114.25586938858032
+   ],
+   "triangles": 1648
+  },
+  {
+   "name": "E21_Canopy_Ridge",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "White cap along the ridge",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    -88.42825889587402,
+    -563.8542652130127,
+    149.14699792861938
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "E21_Terrace_Piers",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Brick piers at both ends of the lower front, with the solid parapets above them; heights from V1 0:04 and 0:16",
+   "materials": [
+    "brick",
+    "black"
+   ],
+   "location_cm": [
+    -562.619686126709,
+    -1873.843002319336,
+    -449.4999885559082
+   ],
+   "triangles": 1760
+  },
+  {
+   "name": "E21_Terrace_Band",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "White edge band of the lower terrace, around both ends",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    -585.5524063110352,
+    -1870.3134536743164,
+    -60.9000027179718
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "E21_Terrace_Floor",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Wedge-shaped terrace floor: wide at the canopy, narrow at the south end",
+   "materials": [
+    "terracetile"
+   ],
+   "location_cm": [
+    -302.7732849121094,
+    -1924.40185546875,
+    -57.999998331069946
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "E21_Terrace_Railing",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Railing on the terrace edge; post positions from V1 0:04, wires simplified",
+   "materials": [
+    "steel",
+    "timber"
+   ],
+   "location_cm": [
+    -626.4876842498779,
+    -1863.3804321289062,
+    -31.90000057220459
+   ],
+   "triangles": 660
+  },
+  {
+   "name": "E21_LowerFront",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Window wall under the terrace; bar positions from V1 0:04, the part behind trees repeats them (C)",
+   "materials": [
+    "glass",
+    "blueframe",
+    "blind",
+    "black"
+   ],
+   "location_cm": [
+    -618.5619354248047,
+    -1863.4288787841797,
+    -452.40001678466797
+   ],
+   "triangles": 2332
+  },
+  {
+   "name": "E21_Lower_Core",
+   "folder": "TwoStoreyBlock",
+   "grade": "D",
+   "note": "Closes the lower storey behind the windows; nothing inside is modelled",
+   "materials": [
+    "black"
+   ],
+   "location_cm": [
+    448.2858657836914,
+    -2138.804244995117,
+    -449.4999885559082
+   ],
+   "triangles": 52
+  },
+  {
+   "name": "E21_WingWall",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Angled brick wall between the entrance hall and the block. Line from above; bands and opening from 2017 photo 2",
+   "materials": [
+    "brick",
+    "black",
+    "white"
+   ],
+   "location_cm": [
+    44.12834644317627,
+    -1215.938377380371,
+    -449.4999885559082
+   ],
+   "triangles": 1056
+  },
+  {
+   "name": "E21_CanopyParapet",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Brick parapet beside the south edge of the canopy, from the corner pier to the upper wall (V1 0:10, 0:16)",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    -343.2105302810669,
+    -1154.734230041504,
+    72.50000238418579
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "E21_WingDoors",
+   "folder": "Entrance",
+   "grade": "C",
+   "note": "Glazed opening in the wing wall; frame positions estimated, no lettering reproduced",
+   "materials": [
+    "glass",
+    "black"
+   ],
+   "location_cm": [
+    114.45000171661377,
+    -1237.1612548828125,
+    -376.99999809265137
+   ],
+   "triangles": 264
+  },
+  {
+   "name": "E21_Upper_FrontWall",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Upper front wall with four windows; window positions agree within 1 pixel between V1 0:04 and 0:16",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    -271.9546318054199,
+    -1939.2086029052734,
+    -36.250001192092896
+   ],
+   "triangles": 2288
+  },
+  {
+   "name": "E21_Upper_Windows",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "White blinds, dark gap below them, pale sills and lintels",
+   "materials": [
+    "whiteblind",
+    "glass",
+    "white",
+    "black"
+   ],
+   "location_cm": [
+    -228.90963554382324,
+    -1827.5421142578125,
+    -28.999999165534973
+   ],
+   "triangles": 880
+  },
+  {
+   "name": "E21_Upper_CanopySide",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Upper walls facing the canopy, with a row of dark high windows under a pale lintel (V1 0:04, 0:10). Lower edge hidden by the canopy",
+   "materials": [
+    "brick",
+    "glass",
+    "white",
+    "black"
+   ],
+   "location_cm": [
+    535.089111328125,
+    -757.5765132904053,
+    -43.50000023841858
+   ],
+   "triangles": 1056
+  },
+  {
+   "name": "E21_Block_OtherWalls",
+   "folder": "TwoStoreyBlock",
+   "grade": "C",
+   "note": "North, west and south walls: line from the roof edge, faces hardly seen; no windows shown because none could be placed",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    798.035192489624,
+    -1596.0748672485352,
+    -449.4999885559082
+   ],
+   "triangles": 1980
+  },
+  {
+   "name": "E21_Block_Veranda",
+   "folder": "TwoStoreyBlock",
+   "grade": "C",
+   "note": "Open corner at the south-east with one pier; partly behind trees in every view",
+   "materials": [
+    "brick",
+    "white",
+    "concrete",
+    "black"
+   ],
+   "location_cm": [
+    -299.83208179473877,
+    -2877.499008178711,
+    -449.4999885559082
+   ],
+   "triangles": 1276
+  },
+  {
+   "name": "E21_Upper_Core",
+   "folder": "TwoStoreyBlock",
+   "grade": "D",
+   "note": "Closes the upper storey behind the walls; nothing inside is modelled",
+   "materials": [
+    "black"
+   ],
+   "location_cm": [
+    738.1694793701172,
+    -1637.3565673828125,
+    -449.4999885559082
+   ],
+   "triangles": 176
+  },
+  {
+   "name": "E21_Block_Roof",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "L-shaped flat roof. Every corner from V1 0:37; height from 0:04, 0:10 and 0:16. South-west corner C",
+   "materials": [
+    "roofconcrete"
+   ],
+   "location_cm": [
+    656.3729286193848,
+    -1612.6258850097656,
+    266.79999828338623
+   ],
+   "triangles": 120
+  },
+  {
+   "name": "E21_Block_RoofEdge",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Raised concrete edge around the roof",
+   "materials": [
+    "roofedge"
+   ],
+   "location_cm": [
+    656.3729286193848,
+    -1613.6159896850586,
+    266.21999740600586
+   ],
+   "triangles": 352
+  },
+  {
+   "name": "E21_Roof_Tanks",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Raised kerb with five dark blue water tanks on the south part of the roof; tank height C",
+   "materials": [
+    "roofedge",
+    "tankblue"
+   ],
+   "location_cm": [
+    1214.2033576965332,
+    -2142.474365234375,
+    301.6000032424927
+   ],
+   "triangles": 956
+  },
+  {
+   "name": "E21_Hall_Steps",
+   "folder": "Entrance",
+   "grade": "B",
+   "note": "Four dark steps as in 2017, now starting at the moved low wall; count estimated",
+   "materials": [
+    "granite"
+   ],
+   "location_cm": [
+    -222.76065349578857,
+    -734.4421863555908,
+    -463.99998664855957
+   ],
+   "triangles": 48
+  },
+  {
+   "name": "E21_Hall_Floor",
+   "folder": "Entrance",
+   "grade": "C",
+   "note": "Paved floor under the canopy, up to the angled walls; depth estimated",
+   "materials": [
+    "paver"
+   ],
+   "location_cm": [
+    273.15449714660645,
+    -946.1250305175781,
+    -449.4999885559082
+   ],
+   "triangles": 28
+  },
+  {
+   "name": "E21_Hall_Ramp",
+   "folder": "Entrance",
+   "grade": "B",
+   "note": "Dark ramp, about 1.3 m wide, between the wing wall and the low wall (V1 0:04, 0:10); slope estimated",
+   "materials": [
+    "granite"
+   ],
+   "location_cm": [
+    -304.50000762939453,
+    -1040.9984588623047,
+    -478.49998474121094
+   ],
+   "triangles": 12
+  },
+  {
+   "name": "E21_Hall_LowWall",
+   "folder": "Entrance",
+   "grade": "B",
+   "note": "Low brick wall between ramp and steps; it stands about 1 m further out than in the 2017 photographs",
+   "materials": [
+    "brickplain",
+    "granite"
+   ],
+   "location_cm": [
+    -357.42499828338623,
+    -941.8185234069824,
+    -463.99998664855957
+   ],
+   "triangles": 132
+  },
+  {
+   "name": "E21_Hall_Walls",
+   "folder": "Entrance",
+   "grade": "C",
+   "note": "Brick walls at the back of the hall; the back is in shadow in every view",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    544.7383880615234,
+    -822.0840454101562,
+    -449.4999885559082
+   ],
+   "triangles": 1276
+  },
+  {
+   "name": "E21_Hall_Planter",
+   "folder": "Entrance",
+   "grade": "B",
+   "note": "Brick planter with a cycad inside the hall (V1 0:04)",
+   "materials": [
+    "brick",
+    "soil"
+   ],
+   "location_cm": [
+    482.12499618530273,
+    -864.2000198364258,
+    -376.99999809265137
+   ],
+   "triangles": 132
+  },
+  {
+   "name": "E21_SpeedHump",
+   "folder": "Ground",
+   "grade": "B",
+   "note": "Low speed hump with yellow lines at the foot of the road (V1 0:07, 0:10, 0:37); height estimated. The 2017 red line is gone",
+   "materials": [
+    "forecourt",
+    "yellowpaint"
+   ],
+   "location_cm": [
+    -1460.8750343322754,
+    1364.4460678100586,
+    -243.64323616027832
+   ],
+   "triangles": 118
+  },
+  {
+   "name": "E21_Court_Hedge",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Clipped hedge with a dark stone edge, following the curve seen from above; it replaces the low planters and the ramp of 2017",
+   "materials": [
+    "hedge",
+    "granite"
+   ],
+   "location_cm": [
+    -212.08581924438477,
+    359.44883823394775,
+    -475.600004196167
+   ],
+   "triangles": 1456
+  },
+  {
+   "name": "E21_Court_Tiles",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Terracotta-coloured floor between the hedge and the windows; height estimated (C)",
+   "materials": [
+    "terracotta"
+   ],
+   "location_cm": [
+    -160.95000505447388,
+    742.3999786376953,
+    -414.69998359680176
+   ],
+   "triangles": 9
+  },
+  {
+   "name": "E21_Island_Hedge",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Clipped hedge just inside the white edge of the planter island (V1 0:07, 0:10)",
+   "materials": [
+    "hedge"
+   ],
+   "location_cm": [
+    -898.408317565918,
+    4.482007026672363,
+    -388.5999917984009
+   ],
+   "triangles": 960
+  },
+  {
+   "name": "E21_Kerb_Hedge",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Row of low clipped bushes on top of the long kerb wall",
+   "materials": [
+    "hedge"
+   ],
+   "location_cm": [
+    -993.0997848510742,
+    2583.306121826172,
+    -170.0395703315735
+   ],
+   "triangles": 1604
+  },
+  {
+   "name": "E21_Cycads",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Four cycads: planter island, triangular bed, bed below the brick wall, entrance hall. Positions seen; plant shape generic",
+   "materials": [
+    "timber",
+    "cycad"
+   ],
+   "location_cm": [
+    -282.8731060028076,
+    447.89462089538574,
+    -345.0999975204468
+   ],
+   "triangles": 2556
+  },
+  {
+   "name": "E21_Bed_Bushes",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Round clipped bushes in dark pots in the bed below the brick wall (V1 0:10); pot shape generic",
+   "materials": [
+    "potgreen",
+    "leaf"
+   ],
+   "location_cm": [
+    -568.1788444519043,
+    1634.6376419067383,
+    -297.25000858306885
+   ],
+   "triangles": 686
+  },
+  {
+   "name": "E21_Brick_Return",
+   "folder": "Facade",
+   "grade": "C",
+   "note": "Short return of the tall brick wall, seen from above only; same height assumed",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    -120.35000324249268,
+    1715.3499603271484,
+    -391.49999618530273
+   ],
+   "triangles": 704
+  },
+  {
+   "name": "E21_EastTerrace",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Low brick parapets around the roof terrace of the window wing, replacing the 2017 planter; heights C. The open-air steps behind it are not modelled",
+   "materials": [
+    "brick",
+    "black"
+   ],
+   "location_cm": [
+    505.15642166137695,
+    734.4250202178955,
+    -391.49999618530273
+   ],
+   "triangles": 1804
+  },
+  {
+   "name": "E21_Front_Hedge",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Low clipped hedge with a dark edge along the windows of the two-storey block (V1 0:07)",
+   "materials": [
+    "leaf",
+    "granite"
+   ],
+   "location_cm": [
+    -685.4292392730713,
+    -1445.6793785095215,
+    -456.7500114440918
+   ],
+   "triangles": 128
+  },
+  {
+   "name": "E21_South_Bed",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Planting bed south of the forecourt: soil, clipped hedge and a row of seven rounded bushes (V1 0:07, 0:37)",
+   "materials": [
+    "soil",
+    "leaf"
+   ],
+   "location_cm": [
+    -930.6026458740234,
+    -2385.2500915527344,
+    -463.99998664855957
+   ],
+   "triangles": 682
+  },
+  {
+   "name": "E21_South_Shrubs",
+   "folder": "Planters",
+   "grade": "C",
+   "note": "Loose shrubs in front of the windows; area seen, each plant generic",
+   "materials": [
+    "leaf",
+    "orangeleaf",
+    "yellowleaf"
+   ],
+   "location_cm": [
+    -943.1487083435059,
+    -2373.5244750976562,
+    -442.25001335144043
+   ],
+   "triangles": 1800
+  },
+  {
+   "name": "E21_Terrace_Pots",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Row of potted plants behind the terrace railing (V1 0:07, 0:37); each plant generic",
+   "materials": [
+    "potred",
+    "leaf"
+   ],
+   "location_cm": [
+    -601.8848896026611,
+    -1846.4618682861328,
+    -28.999999165534973
+   ],
+   "triangles": 1292
+  },
+  {
+   "name": "E21_Roof_Pots",
+   "folder": "TwoStoreyBlock",
+   "grade": "B",
+   "note": "Potted plants along the roof edges and hanging growth below them (V1 0:07, 0:16); numbers approximate",
+   "materials": [
+    "potred",
+    "leaf",
+    "orangeleaf",
+    "cycad"
+   ],
+   "location_cm": [
+    317.1046495437622,
+    -1406.6986083984375,
+    248.45690727233887
+   ],
+   "triangles": 2732
+  },
+  {
+   "name": "E21_Name_Sign",
+   "folder": "Signs",
+   "grade": "B",
+   "note": "Pale cloth sign hung on the terrace railing (V1 0:07); the lettering is a separate actor, the crest is left out",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    -15.950000286102295,
+    323.3500003814697,
+    -156.5999984741211
+   ],
+   "triangles": 44
+  }
+ ]
+}
