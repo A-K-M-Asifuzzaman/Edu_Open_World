@@ -1,6 +1,6 @@
 # Visual upgrade plan: entrance to playing field
 
-Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Plan only. Nothing here has been built, downloaded or installed.**
+Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Approved, not started.** The files in section 9 are downloaded but not used.
 
 | Before building starts | Status |
 |---|---|
@@ -8,7 +8,7 @@ Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Plan only. N
 | Asset policy (section 3) | Approved |
 | Two student characters, only after the visual quality is approved | Approved |
 | Owner's own walkthrough of Milestone 5 | **Open** |
-| This plan, with its download list (section 9) | **Open** |
+| This plan, with its download list (section 9) | Approved |
 
 ## 1. The result in one page
 
@@ -275,9 +275,9 @@ Tests 3 and 4 need your help. If they cannot be done, the report says "not teste
 | Wear hides or changes evidence | Wear is a separate layer that can be switched off |
 | The download grows too large | At most 150 MB added. GitHub's free plan currently includes [10 GiB of large-file storage](https://docs.github.com/en/billing/concepts/product-billing/git-lfs) |
 
-## 9. Downloads to approve
+## 9. Approved downloads
 
-Nothing has been downloaded into the project. Approving this plan approves **this list only**. Sizes were read from the provider on 27 December 2026.
+Approved and downloaded on 27 December 2026. Sources, checksums and real sizes, 119 MB in all: [ASSET_DOWNLOADS.md](ASSET_DOWNLOADS.md). The approval covers **this list only**. The sizes below are the earlier estimates.
 
 | File | Use | Size |
 |---|---|---|

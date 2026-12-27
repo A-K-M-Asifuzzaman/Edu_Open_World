@@ -260,7 +260,7 @@ Only about 4 ms is free on average, and the slowest moments have almost nothing.
 |---|---|---|
 | **Little spare graphics time** | Below 30 FPS in the slowest moments | Save first, add second. Measure after each addition |
 | **18 GB of memory** | Stutter and warnings | Editor alone with other apps closed. One level at a time |
-| **External drive** | It dropped off during a test on 27 December. No files were lost | Good cable, straight into the Mac. Copy work before long tests. Consider moving the project to the internal disk |
+| **External drive** | It dropped off during a test on 27 December. No files were lost | Good cable, straight into the Mac. Copy work before long tests. The project was moved to the internal disk |
 | Evidence is thin | Beauty turns into invention | Rule V2, and grades on every piece |
 | Realism is uneven | Fine plants beside plain walls look worse than either | Whole slice raised together |
 | People look wrong | Stiff or false faces spoil the scene | Two first. Fewer, further away, or none |
