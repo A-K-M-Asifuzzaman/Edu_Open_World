@@ -1,0 +1,916 @@
+{
+ "unit_cm": 145.0,
+ "pieces": [
+  {
+   "name": "Canopy_RightBeam",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Right-hand folded beam, tip to roof terrace; last metres are hidden by air-conditioning units",
+   "materials": [
+    "white",
+    "joint"
+   ],
+   "location_cm": [
+    121.79999351501465,
+    -87.29990720748901,
+    28.999999165534973
+   ],
+   "triangles": 832
+  },
+  {
+   "name": "Canopy_LeftBeam",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Left-hand folded beam, tip to left wing",
+   "materials": [
+    "white",
+    "joint"
+   ],
+   "location_cm": [
+    -720.6786155700684,
+    -411.07497215270996,
+    46.39999866485596
+   ],
+   "triangles": 524
+  },
+  {
+   "name": "Canopy_LeftBeam_LowerFold",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Second, lower sloping strip under the left beam",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    -714.6880149841309,
+    -458.3897590637207,
+    43.50000023841858
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "Canopy_TipSoffit",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Solid triangular underside at the tip, carried by the column",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    -767.0499801635742,
+    96.05683088302612,
+    279.8500061035156
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Canopy_InnerBeam",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Wide sloping inner beam from the column head down to the top of the brick block",
+   "materials": [
+    "white2"
+   ],
+   "location_cm": [
+    -293.62499713897705,
+    -160.2250099182129,
+    141.37500524520874
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Canopy_RearBeam",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Horizontal white beam on the left wing parapet; its far end is hidden",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    472.7064609527588,
+    -703.3530235290527,
+    72.50000238418579
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "Canopy_Roof_Left",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Left translucent roof panel; bar spacing estimated",
+   "materials": [
+    "roofpanel",
+    "white2"
+   ],
+   "location_cm": [
+    -333.50000381469727,
+    -554.6249866485596,
+    98.30999970436096
+   ],
+   "triangles": 1264
+  },
+  {
+   "name": "Canopy_Roof_Right",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Right and rear translucent roof panels; rear edge hidden; bar spacing estimated",
+   "materials": [
+    "roofpanel",
+    "white2"
+   ],
+   "location_cm": [
+    463.99998664855957,
+    -480.67498207092285,
+    98.30999970436096
+   ],
+   "triangles": 6284
+  },
+  {
+   "name": "Canopy_Column",
+   "folder": "Canopy",
+   "grade": "B",
+   "note": "Leaning tapered white column with five ring joints",
+   "materials": [
+    "white",
+    "joint"
+   ],
+   "location_cm": [
+    -727.3200035095215,
+    53.07000279426575,
+    -379.9000024795532
+   ],
+   "triangles": 1512
+  },
+  {
+   "name": "Facade_BrickBlock",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Brick block between the entrance and the windows",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    39.87500071525574,
+    -292.1750068664551,
+    -449.4999885559082
+   ],
+   "triangles": 616
+  },
+  {
+   "name": "Facade_TerraceBand",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "White edge band of the roof terrace",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    29.725000262260437,
+    438.62504959106445,
+    -1.4499999582767487
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "Facade_Fascia",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Dark strip above the windows",
+   "materials": [
+    "black"
+   ],
+   "location_cm": [
+    30.449998378753662,
+    726.4500141143799,
+    -53.64999771118164
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Facade_TerraceFloor",
+   "folder": "Facade",
+   "grade": "C",
+   "note": "Roof terrace floor; depth not measured",
+   "materials": [
+    "concrete"
+   ],
+   "location_cm": [
+    638.0000114440918,
+    536.5000247955322,
+    2.8999999165534973
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "Facade_WindowFrames",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Black window frames",
+   "materials": [
+    "black"
+   ],
+   "location_cm": [
+    7.249999791383743,
+    725.7250308990479,
+    -471.25000953674316
+   ],
+   "triangles": 836
+  },
+  {
+   "name": "Facade_Glass",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Window glass, opaque dark: interior not modelled",
+   "materials": [
+    "glass"
+   ],
+   "location_cm": [
+    9.424999356269836,
+    725.724983215332,
+    -369.7499990463257
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Facade_Blinds",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Pale blinds behind the glass; heights as photographed in 2017",
+   "materials": [
+    "blind"
+   ],
+   "location_cm": [
+    6.887499988079071,
+    725.724983215332,
+    -362.5
+   ],
+   "triangles": 1100
+  },
+  {
+   "name": "Facade_EndPier",
+   "folder": "Facade",
+   "grade": "C",
+   "note": "Brick at the uphill end of the windows, mostly hidden behind the free-standing wall",
+   "materials": [
+    "brick",
+    "white"
+   ],
+   "location_cm": [
+    609.0000152587891,
+    1555.1249504089355,
+    -391.49999618530273
+   ],
+   "triangles": 1188
+  },
+  {
+   "name": "Facade_Core",
+   "folder": "Facade",
+   "grade": "D",
+   "note": "Hidden volume behind the windows; closes the building",
+   "materials": [
+    "black"
+   ],
+   "location_cm": [
+    645.2500343322754,
+    791.6999816894531,
+    -391.49999618530273
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "Terrace_Railing",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Grey posts, timber handrail and about nine wires",
+   "materials": [
+    "steel",
+    "timber"
+   ],
+   "location_cm": [
+    0.0,
+    727.1749973297119,
+    28.999999165534973
+   ],
+   "triangles": 924
+  },
+  {
+   "name": "Terrace_Planter",
+   "folder": "Facade",
+   "grade": "C",
+   "note": "Low brick planter at the back of the terrace; position approximate",
+   "materials": [
+    "brickplain",
+    "grass"
+   ],
+   "location_cm": [
+    869.9999809265137,
+    623.5000133514404,
+    28.999999165534973
+   ],
+   "triangles": 88
+  },
+  {
+   "name": "FreestandingWall",
+   "folder": "Facade",
+   "grade": "B",
+   "note": "Tall free-standing brick wall beside the walkway; thickness C",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    -214.59999084472656,
+    1561.649990081787,
+    -420.49999237060547
+   ],
+   "triangles": 704
+  },
+  {
+   "name": "Wing_SideWall",
+   "folder": "LeftWing",
+   "grade": "B",
+   "note": "Wing wall facing the entrance",
+   "materials": [
+    "brick",
+    "black"
+   ],
+   "location_cm": [
+    443.7000274658203,
+    -1074.4499206542969,
+    -449.4999885559082
+   ],
+   "triangles": 968
+  },
+  {
+   "name": "Wing_Bands",
+   "folder": "LeftWing",
+   "grade": "B",
+   "note": "White horizontal bands around the wing",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    441.5250301361084,
+    -1924.1498947143555,
+    -60.9000027179718
+   ],
+   "triangles": 176
+  },
+  {
+   "name": "Wing_Front",
+   "folder": "LeftWing",
+   "grade": "C",
+   "note": "Wing front: brick piers and a long window; seen at a shallow angle only",
+   "materials": [
+    "brick",
+    "black",
+    "glass"
+   ],
+   "location_cm": [
+    -600.3000259399414,
+    -1921.2499618530273,
+    -449.4999885559082
+   ],
+   "triangles": 1540
+  },
+  {
+   "name": "Wing_UpperFloor",
+   "folder": "LeftWing",
+   "grade": "C",
+   "note": "Upper pavilion on the wing: roof slab, piers and wall; layout simplified",
+   "materials": [
+    "concrete",
+    "white",
+    "black",
+    "brick"
+   ],
+   "location_cm": [
+    -94.2500114440918,
+    -1943.0000305175781,
+    -60.9000027179718
+   ],
+   "triangles": 1232
+  },
+  {
+   "name": "Wing_Railing",
+   "folder": "LeftWing",
+   "grade": "C",
+   "note": "Railing in front of the upper pavilion",
+   "materials": [
+    "steel",
+    "timber"
+   ],
+   "location_cm": [
+    -619.8749542236328,
+    -2001.0000228881836,
+    -43.50000023841858
+   ],
+   "triangles": 836
+  },
+  {
+   "name": "Wing_Core",
+   "folder": "LeftWing",
+   "grade": "D",
+   "note": "Hidden volume behind the wing front",
+   "materials": [
+    "black"
+   ],
+   "location_cm": [
+    -65.25001525878906,
+    -1953.8749694824219,
+    -449.4999885559082
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Entrance_Steps",
+   "folder": "Entrance",
+   "grade": "B",
+   "note": "Dark steps running diagonally between the wing and the block; exact count estimated at four",
+   "materials": [
+    "granite"
+   ],
+   "location_cm": [
+    -255.3715705871582,
+    -748.3186721801758,
+    -463.99998664855957
+   ],
+   "triangles": 48
+  },
+  {
+   "name": "Entrance_Floor",
+   "folder": "Entrance",
+   "grade": "C",
+   "note": "Paved floor under the canopy",
+   "materials": [
+    "paver"
+   ],
+   "location_cm": [
+    -86.9999885559082,
+    -804.7500610351562,
+    -449.4999885559082
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Entrance_Doors",
+   "folder": "Entrance",
+   "grade": "C",
+   "note": "Glazed doors in shadow: position and width estimated, no lettering reproduced",
+   "materials": [
+    "glass",
+    "black"
+   ],
+   "location_cm": [
+    94.25000548362732,
+    -830.1250457763672,
+    -376.99999809265137
+   ],
+   "triangles": 616
+  },
+  {
+   "name": "Entrance_RearWall",
+   "folder": "Entrance",
+   "grade": "C",
+   "note": "Brick above the doors",
+   "materials": [
+    "brick"
+   ],
+   "location_cm": [
+    210.24999618530273,
+    -779.3749809265137,
+    -449.4999885559082
+   ],
+   "triangles": 616
+  },
+  {
+   "name": "Entrance_LowWall",
+   "folder": "Entrance",
+   "grade": "B",
+   "note": "Low brick wall with dark base beside the steps",
+   "materials": [
+    "brickplain",
+    "granite"
+   ],
+   "location_cm": [
+    -344.37501430511475,
+    -1018.6249732971191,
+    -463.99998664855957
+   ],
+   "triangles": 132
+  },
+  {
+   "name": "Ground_Forecourt",
+   "folder": "Ground",
+   "grade": "B",
+   "note": "Concrete forecourt; heights from kerb and step lines, cross-fall smoothed",
+   "materials": [
+    "forecourt"
+   ],
+   "location_cm": [
+    -1043.99995803833,
+    -1268.75,
+    -449.4999885559082
+   ],
+   "triangles": 324
+  },
+  {
+   "name": "Ground_AccessRoad",
+   "folder": "Ground",
+   "grade": "B",
+   "note": "Darker road climbing about 15 percent",
+   "materials": [
+    "asphalt"
+   ],
+   "location_cm": [
+    -1358.4688186645508,
+    3371.249771118164,
+    -224.78783130645752
+   ],
+   "triangles": 4
+  },
+  {
+   "name": "Ground_RedLine",
+   "folder": "Ground",
+   "grade": "B",
+   "note": "Faded red painted line on the forecourt",
+   "materials": [
+    "redline"
+   ],
+   "location_cm": [
+    -1526.3376235961914,
+    303.96740436553955,
+    -428.41224670410156
+   ],
+   "triangles": 52
+  },
+  {
+   "name": "Road_FarKerb",
+   "folder": "Ground",
+   "grade": "C",
+   "note": "Concrete edge wall on the far side of the road, one photo only",
+   "materials": [
+    "concrete"
+   ],
+   "location_cm": [
+    -1854.5501708984375,
+    3371.249771118164,
+    -282.7500104904175
+   ],
+   "triangles": 880
+  },
+  {
+   "name": "Planter_Island",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "White-edged planter around the column",
+   "materials": [
+    "white",
+    "concrete"
+   ],
+   "location_cm": [
+    -867.0999526977539,
+    6.525015830993652,
+    -464.2829895019531
+   ],
+   "triangles": 496
+  },
+  {
+   "name": "Planter_Island_Grass",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Lawn in the planter",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    -873.3308792114258,
+    7.355976104736328,
+    -382.8000068664551
+   ],
+   "triangles": 6
+  },
+  {
+   "name": "Planter_Windows",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Low black planters in front of the block and windows",
+   "materials": [
+    "granite"
+   ],
+   "location_cm": [
+    -103.67499589920044,
+    43.50001811981201,
+    -463.99998664855957
+   ],
+   "triangles": 328
+  },
+  {
+   "name": "Planter_Windows_Shrubs",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Low shrubs",
+   "materials": [
+    "leaf"
+   ],
+   "location_cm": [
+    -102.52044200897217,
+    50.79531669616699,
+    -403.10001373291016
+   ],
+   "triangles": 80
+  },
+  {
+   "name": "Timber_Deck",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Timber-coloured ramp along the windows; slope estimated",
+   "materials": [
+    "deck"
+   ],
+   "location_cm": [
+    -120.34999132156372,
+    949.7499465942383,
+    -474.1499900817871
+   ],
+   "triangles": 44
+  },
+  {
+   "name": "Walkway_StairsAndLandings",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Alternating stair flights and landings; step count estimated",
+   "materials": [
+    "tread"
+   ],
+   "location_cm": [
+    -864.3194198608398,
+    2749.9250411987305,
+    -242.14999675750732
+   ],
+   "triangles": 264
+  },
+  {
+   "name": "Walkway_LowerStair",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Lower flight between two landings, turning down towards the windows; step count and lower landing height estimated (C)",
+   "materials": [
+    "tread"
+   ],
+   "location_cm": [
+    -713.98024559021,
+    1289.050006866455,
+    -427.75001525878906
+   ],
+   "triangles": 204
+  },
+  {
+   "name": "Walkway_LowerWalls",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "White walls on both sides of the lower stair and their end pieces",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    -623.5000133514404,
+    1144.0673828125,
+    -427.75001525878906
+   ],
+   "triangles": 352
+  },
+  {
+   "name": "Walkway_FarWall",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Zigzag white side wall under the handrail",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    -778.6499977111816,
+    2728.900146484375,
+    -271.14999294281006
+   ],
+   "triangles": 484
+  },
+  {
+   "name": "Walkway_NearWall",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Zigzag white side wall next to the planting strip",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    -972.2249984741211,
+    2595.5001831054688,
+    -323.3500003814697
+   ],
+   "triangles": 396
+  },
+  {
+   "name": "Walkway_Handrail",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Timber handrail on grey posts, far side only",
+   "materials": [
+    "timber",
+    "steel"
+   ],
+   "location_cm": [
+    -533.3208560943604,
+    2529.622268676758,
+    -275.5000114440918
+   ],
+   "triangles": 1540
+  },
+  {
+   "name": "Kerb_Wall",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Long white wall between the road and the walkway planting",
+   "materials": [
+    "white"
+   ],
+   "location_cm": [
+    -1026.0562896728516,
+    2573.750114440918,
+    -268.02663803100586
+   ],
+   "triangles": 528
+  },
+  {
+   "name": "Kerb_Planting",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Grass strip behind the kerb wall",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    -1011.3750457763672,
+    2573.750114440918,
+    -240.70000648498535
+   ],
+   "triangles": 528
+  },
+  {
+   "name": "Kerb_ReturnWall",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "White wall running from the kerb corner down to the window court; concrete base showing",
+   "materials": [
+    "white",
+    "concrete"
+   ],
+   "location_cm": [
+    -837.3169898986816,
+    1014.2749786376953,
+    -463.99998664855957
+   ],
+   "triangles": 128
+  },
+  {
+   "name": "Kerb_LowerPlanting",
+   "folder": "Walkway",
+   "grade": "B",
+   "note": "Grass between the return wall and the lower stair",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    -801.8500328063965,
+    1092.5749778747559,
+    -420.49999237060547
+   ],
+   "triangles": 48
+  },
+  {
+   "name": "Hill_LowerGrass",
+   "folder": "Ground",
+   "grade": "C",
+   "note": "Grass between the walkway and the brick retaining walls",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    -536.4999771118164,
+    2537.5,
+    -282.7500104904175
+   ],
+   "triangles": 98
+  },
+  {
+   "name": "Hill_RetainingWalls",
+   "folder": "Ground",
+   "grade": "C",
+   "note": "Two stepped brick retaining walls with planting, simplified",
+   "materials": [
+    "brickplain",
+    "leaf",
+    "brick"
+   ],
+   "location_cm": [
+    491.55001640319824,
+    2490.3751373291016,
+    -391.49999618530273
+   ],
+   "triangles": 484
+  },
+  {
+   "name": "Hill_UpperGrass",
+   "folder": "Ground",
+   "grade": "D",
+   "note": "Hillside beyond the retaining walls; real contours unknown",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    671.1688041687012,
+    3625.0,
+    -174.00000095367432
+   ],
+   "triangles": 82
+  },
+  {
+   "name": "Ground_Surroundings",
+   "folder": "Ground",
+   "grade": "D",
+   "note": "Plain grass around the scene; not based on evidence",
+   "materials": [
+    "grass"
+   ],
+   "location_cm": [
+    -362.5,
+    -1595.0000762939453,
+    -452.40001678466797
+   ],
+   "triangles": 99
+  },
+  {
+   "name": "Road_FarHedge",
+   "folder": "Ground",
+   "grade": "C",
+   "note": "Hedge behind the far kerb, one photo only",
+   "materials": [
+    "leaf"
+   ],
+   "location_cm": [
+    -1913.9999389648438,
+    3371.249771118164,
+    -239.24999237060547
+   ],
+   "triangles": 880
+  },
+  {
+   "name": "Ground_CourtFloor",
+   "folder": "Ground",
+   "grade": "D",
+   "note": "Paving behind the free-standing wall, hidden in all photos",
+   "materials": [
+    "grass",
+    "forecourt"
+   ],
+   "location_cm": [
+    2711.4999771118164,
+    -1015.000057220459,
+    -452.40001678466797
+   ],
+   "triangles": 6
+  },
+  {
+   "name": "Utility_Pole",
+   "folder": "Street",
+   "grade": "B",
+   "note": "Concrete electricity pole with crossarms and lamp, wires omitted; top height C",
+   "materials": [
+    "concrete",
+    "black",
+    "steel",
+    "lamp"
+   ],
+   "location_cm": [
+    -1844.4000244140625,
+    2465.0001525878906,
+    -49.39906895160675
+   ],
+   "triangles": 532
+  },
+  {
+   "name": "Banana_Plant",
+   "folder": "Planters",
+   "grade": "B",
+   "note": "Young banana plant seen in the planter in 2017; leaves simplified",
+   "materials": [
+    "leaf2"
+   ],
+   "location_cm": [
+    -905.0325393676758,
+    155.62212467193604,
+    -333.50000381469727
+   ],
+   "triangles": 80
+  }
+ ]
+}

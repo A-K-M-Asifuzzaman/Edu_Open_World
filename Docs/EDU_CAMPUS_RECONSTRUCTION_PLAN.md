@@ -3,13 +3,13 @@
 Goal: a visually recognisable, architecturally faithful recreation of the real EDU campus in Khulshi, Chattogram.
 Order of priority: recognisable architecture, then visual realism, then gameplay, then the rest of the campus.
 
-Status on 27 December 2026: references are **not yet sufficient** for detailed modelling. Section 4 lists what is needed.
+Status on 27 December 2026: a first entrance reconstruction exists ([report](REAL_ENTRANCE_RECONSTRUCTION.md)). Two drone videos now show the whole campus ([video inventory](EDU_VIDEO_REFERENCES.md), [layout proposal](EDU_CAMPUS_LAYOUT_PROPOSAL.md)). References are **not yet sufficient** for detailed modelling beyond the entrance. Section 4 lists what is needed.
 
 ## 1. Two maps, one set of gameplay
 
 | | Prototype | Real campus |
 |---|---|---|
-| Map | `/Game/EDU/Maps/L_EDU_Prototype` | `/Game/EDU/Campus/Maps/L_EDU_Campus` (not created yet) |
+| Map | `/Game/EDU/Maps/L_EDU_Prototype` | `/Game/EDU/Maps/L_EDU_RealEntrance` (entrance only so far) |
 | Purpose | Test controls, collision, lighting and performance | Recreate the real place |
 | Layout and buildings | Fictional. Never copied into the real map | Built only from recorded evidence |
 
@@ -17,8 +17,8 @@ Status on 27 December 2026: references are **not yet sufficient** for detailed m
 
 **Replacing parts independently**
 - In the prototype, every generated object sits in one Outliner folder per area: Gate, AcademicBuilding, Plaza, Amphitheatre, Garden, Boundary, Trees, StreetFurniture, Signage, Ground, Backdrop, Lighting. The matching code is in `Tools/EDU/build_campus.py`, split by area.
-- In the real map, each building will be its own Level Instance with its own asset folder, for example `/Game/EDU/Campus/Entrance/`. A rough version can then be swapped for a finished one without moving anything else.
-- Real map axes: X = north, Y = east, Z = up, 1 unit = 1 cm.
+- In the real map, each building will be its own Level Instance with its own asset folder, for example `/Game/EDU/RealEntrance/`. A rough version can then be swapped for a finished one without moving anything else.
+- Real map axes, as built: X = west (into the building), Y = north, Z = up, 1 unit = 1 cm. North is approximate.
 
 ## 2. Evidence grades
 
@@ -109,7 +109,7 @@ An iPhone Pro or iPad Pro with LiDAR can scan the entrance and capture many of t
 |---|---|---|
 | 0. Prototype | Test movement, collision and performance in the fictional map | Tests pass and the milestone is accepted |
 | 1. References | Permission, photographs, measurements, drawings | Photo items 1 to 6 and the first five measurements are in hand |
-| 2. Grey entrance | Plain grey canopy, column, walls, steps, road slope and planter in `L_EDU_Campus` | It lines up with S5 to S7 from the same camera positions, and measured sizes match within 5% |
+| 2. Grey entrance | Plain grey canopy, column, walls, steps, road slope and planter in `L_EDU_RealEntrance` | It lines up with S5 to S7 from the same camera positions, and measured sizes match within 5% |
 | 3. Finished entrance | Real materials, glazing, signs, planting and light | People who know EDU recognise it without being told, and it holds 30 FPS |
 | 4. Surroundings | Approach road, stepped walkway, neighbouring fronts | Same checks as stage 3 |
 | 5. Rest of campus | One building at a time | Each building has its own references first |
