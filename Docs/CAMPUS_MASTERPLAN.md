@@ -1,6 +1,8 @@
 # EDU campus masterplan
 
-27 December 2026. **An estimate from video, not a survey.** The overall scale may be wrong by about 7%.
+**Historical reconstruction.** Reference date: December 2021. It does not show verified 2026 conditions.
+
+27 December 2026. An estimate from video, not a survey. **The overall scale is unverified and may be wrong by about 7%.**
 
 Evidence and timestamps: [EDU_VIDEO_REFERENCES.md](EDU_VIDEO_REFERENCES.md). How the plan was traced: [EDU_CAMPUS_LAYOUT_PROPOSAL.md](EDU_CAMPUS_LAYOUT_PROPOSAL.md).
 
@@ -16,6 +18,10 @@ Evidence and timestamps: [EDU_VIDEO_REFERENCES.md](EDU_VIDEO_REFERENCES.md). How
 
 - **To edit it:** open `Tools/EDU_RealCampus/EDU_Campus_Blockout.blend` in Blender, or the level `L_EDU_Blockout` in Unreal. Each area is a separate object.
 - **To change it for good:** correct the outline in `campus_layout.py` or the height in `campus_blockout.py`, then run the script again.
+
+## What is built
+
+![Status of the 21 areas](PHASE_5_STATUS.png)
 
 ## The 21 areas
 
@@ -33,8 +39,8 @@ Area numbers match the picture. "Placeholder" means the number was picked only s
 | 8 | Lower grass with planters | Inferred | Placeholder | V1 0:37; V2 5:20 |
 | 9 | Amphitheatre | Clear | Placeholder; the bowl is not shaped | V1 0:34; V2 5:00 |
 | 10 | Roof terrace above the window wall | Clear | Estimated | V1 0:37; V2 5:00 |
-| 11 | Two-storey block | Clear | Estimated from the east front only | V1 0:07, 0:37 |
-| 12 | Canopy | Clear | Estimated; shown flat here, sloped in the entrance model | V1 0:10; 2017 photos |
+| 11 | Two-storey block | Clear in the video, L-shaped. **The entrance model has a wrong rectangular outline** | Estimated from the east front only | V1 0:07, 0:34, 0:37 |
+| 12 | Canopy | Clear in the video. **One rear corner of the entrance model is about 9 m out of place** | Estimated; shown flat here, sloped in the entrance model | V1 0:10, 0:34, 0:37; 2017 photos |
 | 13, 14 | Metal-roof halls | Inferred | Placeholder, 7 m | V2 2:40, 4:55 |
 | 15 | Guard house | Clear | Estimated | V1 0:10, 0:13 |
 | 16 | Basketball half court | Clear, official size assumed | Placeholder | V2 2:56 |
@@ -43,6 +49,29 @@ Area numbers match the picture. "Placeholder" means the number was picked only s
 | 19 | White stepped platform | Clear | Placeholder; steps not counted | V2 2:56 |
 | 20 | Covered stage | Inferred | Placeholder, 6 m | V2 0:51, 2:56 |
 | 21 | Slide and side stairs | Clear | Placeholder; drawn flat on top of the hill, slope not measured | V1 0:22; V2 2:05 |
+
+## Features added after the review
+
+Real features seen in the videos that the 21 areas leave out. Milestones are explained in [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
+
+| ID | Feature | Seen in | Built? | Milestone |
+|---|---|---|---|---|
+| F1 | North gate | V1 0:37; V2 1:08–1:16 | No | 6 |
+| F2 | Yellow speed hump | V1 0:07–0:19, 0:37; V2 0:46 | No | 5 |
+| F3 | Lower terrace in front of the two-storey block, with pots and a glass railing | V1 0:07, 0:37; V2 0:46 | No | 5 |
+| F4 | Hedge beds between the motorbike parking and the potted strip | V1 0:37; V2 0:46 | No | 5 |
+| F5 | Tiled passage and stair between the amphitheatre and the two-storey block | V1 0:34, 0:37 | No | 8 |
+| F6 | Planted terraces, brick edges and striped wall beside the slide | V1 0:22; V2 2:05 | No | 7 |
+| F7 | Green pergola, "EDU" letters and small pool at the slide | V1 0:22 | No | 7 |
+| F8 | Hill paths and the language monument | V1 0:22; V2 0:36, 4:00–4:20 | No | 9 |
+| F9 | Court fence, basketball hoop and floodlight tower | V2 0:51–0:56 | No | 6 |
+| F10 | Curved white "East Delta University" wall and steps at the stage | V2 0:51, 1:55–2:00 | No | 6 |
+| F11 | East end of the path below the EDU letters | V1 0:13, partly | Built only to the edge of the level | 6 |
+| F12 | Tiled upper terrace with palms | V1 0:49 | No. Its place on the plan is unknown | Unplaced |
+| F13 | Orange-roofed building and car park beside the gate | V1 0:37 | No. They may not belong to EDU | Not planned |
+| F14 | Cafeteria, as a place on the plan | OpenStreetMap; V1 1:20 | No. Its position is not confirmed | Later |
+| F15 | Site boundary | – | Unknown | Unknown |
+| F16 | EDU letters, garden, EDU sign, south boundary wall | V1 0:13, 0:28, 0:37, 0:40 | Yes, with zone 1 | Done |
 
 ## Levels and routes
 
@@ -62,12 +91,6 @@ Area numbers match the picture. "Placeholder" means the number was picked only s
 
 ## Order of work
 
-| Zone | Content | Ready to build? |
-|---|---|---|
-| **1** | **Field, guard house, EDU letters, garden, potted path, EDU sign** | **Built for review, see [CAMPUS_ZONE_1_FIELD.md](CAMPUS_ZONE_1_FIELD.md)** |
-| 2 | Courts, both platforms, covered stage | Yes, after solving one more camera for heights |
-| 3 | Slide, side stairs, hill, language monument | Partly; the hill needs heights |
-| 4 | Roof terrace and amphitheatre | Shape yes, heights no |
-| 5 | Two-storey block and halls | East side only; needs photos of the rest |
+Zone 1 is built for review: [CAMPUS_ZONE_1_FIELD.md](CAMPUS_ZONE_1_FIELD.md). The status of every area, the features this list leaves out and the order of the next milestones are in [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
 
 **Levels in Unreal.** One ordinary level is enough at this size. I would move to streamed sub-levels, one per zone, when memory or frame rate calls for it. World Partition is meant for much larger maps.

@@ -1,8 +1,8 @@
 # EDU Open World
 
-A walkable 3D study of the East Delta University (EDU) campus in Khulshi, Chattogram, Bangladesh, made with Unreal Engine 5.9.
+A walkable **historical reconstruction** of the East Delta University (EDU) campus in Khulshi, Chattogram, Bangladesh, made with Unreal Engine 5.9. It aims to show the campus as it looked in about December 2021. The entrance still has its 2017 appearance.
 
-> **Not an official EDU project, and not a survey.** Sizes are estimated from photographs and video. The overall scale may be wrong by about 7%.
+> **Not an official EDU project, and not a survey.** It does not show verified 2026 conditions. Sizes are estimated from photographs and video, and the overall scale may be wrong by about 7%. The canopy and the two-storey block beside the entrance have [known shape errors](Docs/PHASE_5_PLAN.md#shape-errors-to-correct-first).
 
 ![The playing field and EDU letters](Docs/Screenshots/CampusZone1/2_stones_letters.jpg)
 
@@ -26,6 +26,7 @@ A walkable 3D study of the East Delta University (EDU) campus in Khulshi, Chatto
 ## Documents
 
 - [Campus zone 1: what is modelled, evidence, tests](Docs/CAMPUS_ZONE_1_FIELD.md)
+- [Phase 5 plan: what is missing and what comes next](Docs/PHASE_5_PLAN.md)
 - [Campus masterplan](Docs/CAMPUS_MASTERPLAN.md)
 - [Entrance reconstruction](Docs/REAL_ENTRANCE_RECONSTRUCTION.md)
 - [Interior plan](Docs/INTERIOR_PLAN.md) (nothing built yet)

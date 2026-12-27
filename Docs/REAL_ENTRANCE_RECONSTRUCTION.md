@@ -2,7 +2,9 @@
 
 27 December 2026. Level: `/Game/EDU/Maps/L_EDU_RealEntrance`.
 
-**Status: ready for your visual review. Not declared architecturally accurate.** Nothing has been measured on site. The overall size may be wrong by about 7% either way, so no dimension here is good to the centimetre.
+**Historical reconstruction of the entrance as it looked in 2017.** It is kept as a historical reference. A December 2021 version is planned in [PHASE_5_PLAN.md](PHASE_5_PLAN.md). Neither shows verified 2026 conditions.
+
+**Not declared architecturally accurate. Two shape errors are known: the rear of the canopy and the outline of the two-storey block** (sections 6 and 9). Nothing has been measured on site. The overall size may be wrong by about 7% either way, so no dimension here is good to the centimetre.
 
 Words used in this report:
 - **Observed:** can be seen in a named photograph or video frame.
@@ -13,7 +15,7 @@ Words used in this report:
 
 | Question | Answer |
 |---|---|
-| Does the main shape match the 2017 photographs? | Yes for the canopy, column, window wall, railing and tall brick wall. Their outlines fall on the photographs (section 3) |
+| Does the main shape match the 2017 photographs? | Yes, for the sides they show: the canopy, column, window wall, railing and tall brick wall. Their outlines fall on the photographs (section 3) |
 | Were the two known errors fixed? | Yes. Average difference at those corners went from about 1.0 m to 0.1 m (section 4) |
 | Do materials and light match? | Partly. Brick, concrete and sky are recognisable but simplified (section 5) |
 | Is the size right? | Unknown within ±7%. One tape measurement would settle it |
@@ -145,6 +147,23 @@ The level has 59 separate pieces. Each carries its evidence grade as a tag in Un
 
 The background trees are assumed as well. They are reused from the prototype.
 
+### Grades corrected on 27 December 2026
+
+The table above shows the grades as first given, which are still the tags in Unreal. Six of them were too high. A piece counted as "clearly seen" when only its front was visible. **A grade must describe the least certain part of a piece.**
+
+| Piece | Was | Now | Reason |
+|---|---|---|---|
+| `Canopy_RearBeam` | B | **C, wrong** | Its far end was hidden in 2017. The 2021 view puts it about 9 m away |
+| `Canopy_Roof_Right` | B | **C, wrong** | Follows the same wrong rear corner |
+| `Canopy_RightBeam` | B | **C** | Front confirmed. Rear end about 2 m off |
+| `Wing_SideWall` | B | **C, wrong** | Front seen. Rear part does not follow the real L-shape |
+| `Wing_Bands` | B | **C, wrong** | Drawn around the wrong outline |
+| `FreestandingWall` | B | **C** | Front seen. The short return that makes it L-shaped is missing |
+
+`Wing_Front`, `Wing_UpperFloor`, `Wing_Railing` and `Facade_TerraceFloor` stay at C, and `Wing_Core` at D. Their outlines are now known to be wrong or simplified, not just uncertain.
+
+**Corrected totals:** A 0, B 35, C 19, D 5. The tags in Unreal will be updated when modelling is approved, because changing them would change the level.
+
 ## 7. Gameplay tests
 
 **Automated: 18 of 18 passed** on the final version, using simulated key presses in Play mode. They cover:
@@ -212,6 +231,8 @@ Measured on the MacBook with M3 Pro and 18 GB, on mains power, playing inside th
 | Crashes, failed assertions, Blueprint errors | None |
 
 ## 9. Remaining inaccuracies
+
+**Found later, on 27 December 2026:** compared with the 2021 overhead view, the south-west rear corner of the canopy is about 9 m out of place (8.7–9.9 m over the possible scales). The two-storey block is drawn as a rectangle of about 17 × 11 m, but it is L-shaped, with a longest side of about 29 m. Neither rear was visible in the 2017 photographs. Details: [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
 
 1. The overall scale, ±7%.
 2. The lower landing's height and all step counts.

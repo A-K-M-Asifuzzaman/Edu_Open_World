@@ -1,6 +1,8 @@
 # Campus zone 1: playing field, guard house and EDU letters
 
-27 December 2026. Level: `/Game/EDU/Maps/L_EDU_Campus`. **A reconstruction from video, not a survey.** The overall scale may be wrong by about 7%, and no size here was measured on site.
+27 December 2026. Level: `/Game/EDU/Maps/L_EDU_Campus`. **Historical reconstruction.** Reference date: December 2021. It does not show verified 2026 conditions. The entrance in this level still has its 2017 appearance.
+
+This is a reconstruction from video, not a survey. **The overall scale is unverified and may be wrong by about 7%.** No size here was measured on site.
 
 ![Stepping stones, guard house and EDU letters](Screenshots/CampusZone1/2_stones_letters.jpg)
 
@@ -34,6 +36,8 @@ V1 is the 2021 video and V2 the 2022 video in [EDU_VIDEO_REFERENCES.md](EDU_VIDE
 
 Each piece also carries a grade in `Tools/EDU_RealCampus/manifest.json`: 21 pieces are B (seen clearly), 3 are C (estimated) and 1 is D (assumed). None is A (measured).
 
+**Three B grades are too generous**, because they cover hidden parts. Read them as C until the tags are updated in the next modelling milestone: `GuardHouse_Walls` (sides and back assumed), `Bank_Path` (east end continued by estimate) and `Field_Grass` (east end not seen from above).
+
 The place names floating in the level are labels for visitors. They do not exist on the campus. "Guard house", "Playing field" and "Garden" are our descriptions, not official names.
 
 ## 3. Comparison with the 2021 video
@@ -56,12 +60,13 @@ The video frames themselves are copyrighted, so they are not shown here. Open [V
 ## 4. Known differences
 
 1. **The entrance is still the 2017 version.** The 2021 video shows a yellow speed hump, a cycad in the planter and a banner, and no red line.
-2. The EDU letters sit slightly higher in the model than in the video at 0:13.
-3. Trees and plants are simple shapes, not the real species.
-4. The sign's typeface, the pole height and the ground above the letters are guesses.
-5. The dry patch in the field has blocky edges.
-6. There is no ground beyond the edge of the modelled area. From high above you can see where it stops.
-7. Nothing here shows how the campus looks in 2026.
+2. **The entrance has two shape errors, seen from above.** The rear of the canopy extends too far back, by about 9 m at one corner, and the two-storey block has the wrong outline. See [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
+3. The EDU letters sit slightly higher in the model than in the video at 0:13.
+4. Trees and plants are simple shapes, not the real species.
+5. The sign's typeface, the pole height and the ground above the letters are guesses.
+6. The dry patch in the field has blocky edges.
+7. There is no ground beyond the edge of the modelled area. From high above you can see where it stops.
+8. Nothing here shows how the campus looks in 2026.
 
 ## 5. Tests
 

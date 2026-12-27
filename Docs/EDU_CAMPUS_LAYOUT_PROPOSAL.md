@@ -1,5 +1,7 @@
 # EDU campus: source-backed layout proposal
 
+**Historical reconstruction.** Reference date: December 2021. It does not show verified 2026 conditions.
+
 27 December 2026. **For review. Nothing here has been checked on site, and no building beyond the entrance area has been modelled.**
 
 Sources V1 and V2 are listed with timestamps in [EDU_VIDEO_REFERENCES.md](EDU_VIDEO_REFERENCES.md). S1–S8 are in [EDU_CAMPUS_RECONSTRUCTION_PLAN.md](EDU_CAMPUS_RECONSTRUCTION_PLAN.md).
@@ -20,7 +22,7 @@ The plan is drawn by `Tools/EDU_RealCampus/campus_layout.py`, so any position ca
 4. **North** comes from the direction of the campus road in OpenStreetMap (S3), and should be right to within about 5°.
 5. **The metal-roof halls** use the overhead shot for their near edge. Their depth comes from oblique views and OpenStreetMap, so it is less certain.
 
-**Does the entrance model agree with the aerial view?** The parts fixed by the 2017 photographs do. Two parts did not, and were corrected on 27 December 2026.
+**Does the entrance model agree with the aerial view?** The parts fixed by the 2017 photographs do. Two parts did not, and were corrected on 27 December 2026. **A later check found two more errors, not yet corrected:** the rear of the canopy and the outline of the two-storey block. See [PHASE_5_PLAN.md](PHASE_5_PLAN.md).
 
 | Point | Difference when first compared | Now |
 |---|---|---|
@@ -82,7 +84,7 @@ The courts have better scale of their own. The badminton court (official size 13
 - **2021 to 2022:** the blue conference banner on the tall brick wall was removed.
 - **After August 2022:** unknown.
 
-**Decision for you:** the entrance level shows 2017. I suggest moving it to 2021–2022, because that is the only period for which we can see the whole campus.
+**Decision:** December 2021 is the approved reference date. The 2017 entrance level is kept as a historical reference.
 
 ## 5. Uncertain dimensions
 
@@ -132,19 +134,6 @@ Ranges use the possible scale of 1.35–1.55 m per unit. Every value is grade C,
 - Written permission to use the EDU name, logo and campus likeness if the project is ever published.
 - Original video files, with permission to keep stills.
 
-## 7. Proposed order of work
+## 7. Order of work
 
-Each area stays a separate set of assets, so it can be replaced without touching the others or the gameplay.
-
-| Step | Area | Ready? |
-|---|---|---|
-| 1 | **Finish the entrance:** L-shaped wall, glass-panel canopy top, 2021–2022 planting. The lower stair and planter corner are already corrected | Yes, after your review |
-| 2 | **Grey layout of the whole campus** from this plan, in its own level: simple blocks, road, field, slopes | Yes, as grey blocks only |
-| 3 | Terrace and amphitheatre | Shape yes, heights no |
-| 4 | Two-storey block | East side yes, south and west need photos |
-| 5 | Field, courts, platforms, stage, EDU letters | Yes for form; heights estimated |
-| 6 | Metal-roofed halls | Needs ground photos |
-| 7 | Hill, garden path, slide, monument | Partly; hill height unknown |
-| 8 | Interiors | Not started, by agreement |
-
-**Performance:** the project's target is a stable 30 FPS on the M3 Pro. Grey blocks come first so frame rate can be measured before any detail is added. Trees are likely to be the main cost.
+Replaced by the milestones in [PHASE_5_PLAN.md](PHASE_5_PLAN.md).

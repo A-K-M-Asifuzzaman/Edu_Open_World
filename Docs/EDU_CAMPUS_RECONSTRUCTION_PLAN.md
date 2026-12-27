@@ -1,6 +1,6 @@
 # East Delta University campus: reference and reconstruction plan
 
-Goal: a visually recognisable, architecturally faithful recreation of the real EDU campus in Khulshi, Chattogram.
+Goal: a visually recognisable, evidence-based **historical reconstruction** of the real EDU campus in Khulshi, Chattogram, as it looked in about December 2021. It does not show verified 2026 conditions.
 Order of priority: recognisable architecture, then visual realism, then gameplay, then the rest of the campus.
 
 Status on 27 December 2026: a first entrance reconstruction exists ([report](REAL_ENTRANCE_RECONSTRUCTION.md)). Two drone videos now show the whole campus ([video inventory](EDU_VIDEO_REFERENCES.md), [layout proposal](EDU_CAMPUS_LAYOUT_PROPOSAL.md)). References are **not yet sufficient** for detailed modelling beyond the entrance. Section 4 lists what is needed.
@@ -22,7 +22,7 @@ Status on 27 December 2026: a first entrance reconstruction exists ([report](REA
 
 ## 2. Evidence grades
 
-Every object in the real map gets one of these as an actor tag.
+Every object in the real map gets one of these as an actor tag. The grade must describe the least certain part of the object.
 
 | Grade | Meaning |
 |---|---|
