@@ -1,6 +1,6 @@
 # Visual upgrade plan: entrance to playing field
 
-Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Approved. Packages V0 and V2 to V5 are built and wait for the owner's review (Stop A). Results: [VISUAL_UPGRADE_1.md](VISUAL_UPGRADE_1.md).** V1 gave no saving. V6 to V8 have not started.
+Step Q1 of the [quality plan](QUALITY_PLAN.md). 27 December 2026. **Approved. Packages V0 and V2 to V5 are built and received a conditional pass (Stop A). Next: [visual upgrade 2](VISUAL_UPGRADE_2_PLAN.md). Results: [VISUAL_UPGRADE_1.md](VISUAL_UPGRADE_1.md).** V1 gave no saving. V6 to V8 have not started.
 
 | Before building starts | Status |
 |---|---|

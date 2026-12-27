@@ -30,7 +30,7 @@ A walkable **historical reconstruction** of the East Delta University (EDU) camp
 - [Phase 5 plan: what is missing and what comes next](Docs/PHASE_5_PLAN.md)
 - [Campus masterplan](Docs/CAMPUS_MASTERPLAN.md)
 - [Entrance in 2017](Docs/REAL_ENTRANCE_RECONSTRUCTION.md)
-- [Product design](Docs/PRODUCT_DESIGN.md), [quality plan](Docs/QUALITY_PLAN.md) and [visual upgrade plan](Docs/VISUAL_UPGRADE_PLAN.md) (plans)
+- [Product design](Docs/PRODUCT_DESIGN.md), [quality plan](Docs/QUALITY_PLAN.md) and [visual upgrade plan](Docs/VISUAL_UPGRADE_PLAN.md) (plans), [visual upgrade 2](Docs/VISUAL_UPGRADE_2_PLAN.md) (approved, only step A authorised)
 - [Visual upgrade, stage 1](Docs/VISUAL_UPGRADE_1.md): entrance to playing field, before and after, measurements, known defects
 - [Interior plan](Docs/INTERIOR_PLAN.md) (nothing built yet)
 - [Video sources](Docs/EDU_VIDEO_REFERENCES.md)

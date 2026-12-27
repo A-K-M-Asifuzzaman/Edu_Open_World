@@ -1,6 +1,6 @@
 # Visual upgrade, stage 1: entrance to playing field
 
-27 December 2026. The first visual milestone of EDUverse, covering packages V0 and V2 to V5 of the [visual upgrade plan](VISUAL_UPGRADE_PLAN.md). **Waiting for the owner's review.** The project as a whole is not finished, and Milestones 6 to 10 are unchanged.
+27 December 2026. The first visual milestone of EDUverse, covering packages V0 and V2 to V5 of the [visual upgrade plan](VISUAL_UPGRADE_PLAN.md). **Conditional pass by the owner on 27 December 2026**, with open issues in section 7. The project as a whole is not finished, and Milestones 6 to 10 are unchanged.
 
 The work is in its own level, `Content/EDU/Maps/L_EDU_Slice01`. The Milestone 5 campus, the 2017 entrance, the prototype and the template level were not changed.
 
@@ -138,6 +138,33 @@ Simulated key presses moved the real game character.
 8. The pause at the start is hidden, not solved.
 9. The plants take more than a fifth of the graphics time.
 
-## 7. Undo and repeat
+## 7. Open issues after the review
+
+### Unresolved: editor memory above the limit
+
+The editor used 12.1 GB while playing the upgraded level from a fresh start. The limit is 12 GB, and macOS showed a memory warning. The packaged game is not affected: 6.0 GB, normal pressure. The cause has not been isolated. Work on it is step A of the [next plan](VISUAL_UPGRADE_2_PLAN.md).
+
+### Explained, not yet changed: double-click opens the template level
+
+`GameDefaultMap` in `Config/DefaultEngine.ini` still names Unreal's Third Person level, and a game started without instructions opens that one. Test: the same packaged game, with only this setting overridden at launch, opened in `L_EDU_Slice01`. The lasting correction is one line, followed by a new package and three double-click tests. Until then the starter file next to the game stays in use.
+
+### Explained: the two entrance checks that do not pass
+
+Both belong to the 2017 level, where they still pass. Milestone 5 had already taken them out of the campus checks and replaced them.
+
+| Check | Expects (2017) | Now (2021) | Verdict |
+|---|---|---|---|
+| Blocked by south limit | A wall at the south edge of the small 2017 level | The playing field begins there. New checks test the real limits around the field, and they pass | **Outdated** |
+| Ramp along the windows | A ramp, ending at one exact height | The 2021 hedge stands across the route and a flat court replaced the ramp, so the floor is 8 to 14 cm higher. The new check "court beside the curved hedge" passes | **Outdated** |
+
+Three tests to rule out a real fault:
+
+- **Solid objects:** 146 in the Milestone 5 level and 146 in the upgraded level, with the same shapes, positions and collision settings.
+- **Repeats:** both checks failed every time on both levels, 6 of 6 for the ramp.
+- **One difference, explained:** on the upgraded level the character ran out of time in 2 of 6 ramp walks, while sliding along the hedge. The Milestone 5 level does the same, 3 of 6, when it is slowed down to 25 frames per second. With two more seconds, the upgraded level arrives 6 of 6 times. The cause is the slower editor, not the level.
+
+No regression was found. The 19 checks will only be used on the 2017 level from now on.
+
+## 8. Undo and repeat
 
 Every step has an undo in `Tools/EDU_Slice01`: `surfaces.py` (`apply(..., undo=True)`), `sky.py` (`light(undo=True)`) and `foliage.py` (`dress(undo=True)`). `measure.py` repeats the timed walk and `views.py` the pictures.
